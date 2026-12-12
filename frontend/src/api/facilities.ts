@@ -1,6 +1,13 @@
 import type { Facility } from "../types/facility";
 
-export const API_BASE_URL = import.meta.env.VITE_API_URL || "";
+const DEFAULT_DEPLOYED_API_URL = "https://playspace-api.onrender.com";
+
+const rawApiBaseUrl = (
+  import.meta.env.VITE_API_URL ||
+  (import.meta.env.DEV ? "" : DEFAULT_DEPLOYED_API_URL)
+).trim();
+
+export const API_BASE_URL = rawApiBaseUrl.replace(/\/+$/, "");
 
 export interface FetchFacilitiesResponse {
   count: number;

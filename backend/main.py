@@ -716,12 +716,23 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=[
+def get_allowed_cors_origins() -> list[str]:
+    origins = [
+        "https://play-space-mu.vercel.app",
         "http://localhost:5173",
         "http://127.0.0.1:5173",
-    ],
+    ]
+    extra_raw = os.getenv("CORS_ORIGINS", "")
+    for item in extra_raw.split(","):
+        cleaned = item.strip().rstrip("/")
+        if cleaned and cleaned not in origins:
+            origins.append(cleaned)
+    return origins
+
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=get_allowed_cors_origins(),
     allow_origin_regex=r"^https?://(localhost|127\.0\.0\.1|\[::1\])(:\d+)?$",
     allow_credentials=True,
     allow_methods=["*"],
