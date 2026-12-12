@@ -1,0 +1,1737 @@
+record_id,data_source,facility_id,facility_type,sport,location,booking_date,day_of_week,is_weekend,hour_of_day,duration_minutes,hourly_rate,booking_status
+HIST-00001,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-05,Thu,0,6,60,500,confirmed
+HIST-00002,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-05,Thu,0,6,60,500,confirmed
+HIST-00003,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-05,Thu,0,7,60,500,confirmed
+HIST-00004,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-05,Thu,0,8,60,500,confirmed
+HIST-00005,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-05,Thu,0,8,60,500,confirmed
+HIST-00006,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-05,Thu,0,10,60,500,confirmed
+HIST-00007,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-05,Thu,0,11,60,500,cancelled
+HIST-00008,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-05,Thu,0,17,60,500,confirmed
+HIST-00009,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-05,Thu,0,17,60,500,confirmed
+HIST-00010,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-05,Thu,0,18,60,500,confirmed
+HIST-00011,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-05,Thu,0,18,60,500,confirmed
+HIST-00012,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-05,Thu,0,18,60,500,confirmed
+HIST-00013,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-05,Thu,0,19,60,500,confirmed
+HIST-00014,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-05,Thu,0,19,60,500,confirmed
+HIST-00015,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-05,Thu,0,20,60,500,confirmed
+HIST-00016,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-05,Thu,0,20,60,500,rejected
+HIST-00017,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-05,Thu,0,7,60,200,confirmed
+HIST-00018,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-05,Thu,0,7,60,200,confirmed
+HIST-00019,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-05,Thu,0,7,60,200,cancelled
+HIST-00020,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-05,Thu,0,8,60,200,cancelled
+HIST-00021,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-05,Thu,0,11,60,200,confirmed
+HIST-00022,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-05,Thu,0,13,60,200,rejected
+HIST-00023,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-05,Thu,0,14,60,200,confirmed
+HIST-00024,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-05,Thu,0,16,60,200,confirmed
+HIST-00025,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-05,Thu,0,17,60,200,confirmed
+HIST-00026,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-05,Thu,0,18,60,200,confirmed
+HIST-00027,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-05,Thu,0,19,60,200,cancelled
+HIST-00028,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-05,Thu,0,19,60,200,pending
+HIST-00029,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-05,Thu,0,19,60,200,pending
+HIST-00030,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-05,Thu,0,20,60,200,confirmed
+HIST-00031,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-05,Thu,0,20,60,200,confirmed
+HIST-00032,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-05,Thu,0,21,60,200,confirmed
+HIST-00033,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-05,Thu,0,21,60,200,confirmed
+HIST-00034,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-05,Thu,0,6,60,800,confirmed
+HIST-00035,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-05,Thu,0,7,60,800,confirmed
+HIST-00036,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-05,Thu,0,9,60,800,confirmed
+HIST-00037,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-05,Thu,0,11,60,800,cancelled
+HIST-00038,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-05,Thu,0,12,60,800,confirmed
+HIST-00039,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-05,Thu,0,18,60,800,pending
+HIST-00040,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-05,Thu,0,18,60,800,confirmed
+HIST-00041,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-05,Thu,0,19,60,800,confirmed
+HIST-00042,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-05,Thu,0,20,60,800,pending
+HIST-00043,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-05,Thu,0,21,60,800,pending
+HIST-00044,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-05,Thu,0,7,90,600,confirmed
+HIST-00045,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-05,Thu,0,7,90,600,confirmed
+HIST-00046,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-05,Thu,0,8,90,600,confirmed
+HIST-00047,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-05,Thu,0,11,90,600,confirmed
+HIST-00048,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-05,Thu,0,12,90,600,confirmed
+HIST-00049,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-05,Thu,0,16,90,600,confirmed
+HIST-00050,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-05,Thu,0,16,90,600,confirmed
+HIST-00051,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-05,Thu,0,6,60,400,confirmed
+HIST-00052,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-05,Thu,0,7,60,400,confirmed
+HIST-00053,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-05,Thu,0,8,60,400,rejected
+HIST-00054,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-05,Thu,0,9,60,400,confirmed
+HIST-00055,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-05,Thu,0,11,60,400,confirmed
+HIST-00056,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-05,Thu,0,13,60,400,confirmed
+HIST-00057,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-05,Thu,0,16,60,400,confirmed
+HIST-00058,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-05,Thu,0,17,60,400,pending
+HIST-00059,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-05,Thu,0,18,60,400,confirmed
+HIST-00060,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-05,Thu,0,18,60,400,confirmed
+HIST-00061,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-05,Thu,0,18,60,400,confirmed
+HIST-00062,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-05,Thu,0,19,60,400,confirmed
+HIST-00063,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-05,Thu,0,20,60,400,cancelled
+HIST-00064,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-05,Thu,0,20,60,400,confirmed
+HIST-00065,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-06,Fri,0,6,60,500,confirmed
+HIST-00066,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-06,Fri,0,7,60,500,pending
+HIST-00067,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-06,Fri,0,8,60,500,confirmed
+HIST-00068,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-06,Fri,0,8,60,500,confirmed
+HIST-00069,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-06,Fri,0,10,60,500,rejected
+HIST-00070,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-06,Fri,0,11,60,500,confirmed
+HIST-00071,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-06,Fri,0,17,60,500,confirmed
+HIST-00072,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-06,Fri,0,17,60,500,pending
+HIST-00073,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-06,Fri,0,17,60,500,rejected
+HIST-00074,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-06,Fri,0,18,60,500,rejected
+HIST-00075,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-06,Fri,0,18,60,500,confirmed
+HIST-00076,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-06,Fri,0,19,60,500,confirmed
+HIST-00077,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-06,Fri,0,20,60,500,confirmed
+HIST-00078,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-06,Fri,0,20,60,500,confirmed
+HIST-00079,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-06,Fri,0,6,60,200,confirmed
+HIST-00080,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-06,Fri,0,7,60,200,confirmed
+HIST-00081,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-06,Fri,0,7,60,200,confirmed
+HIST-00082,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-06,Fri,0,8,60,200,confirmed
+HIST-00083,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-06,Fri,0,8,60,200,confirmed
+HIST-00084,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-06,Fri,0,11,60,200,cancelled
+HIST-00085,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-06,Fri,0,12,60,200,confirmed
+HIST-00086,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-06,Fri,0,15,60,200,confirmed
+HIST-00087,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-06,Fri,0,17,60,200,confirmed
+HIST-00088,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-06,Fri,0,17,60,200,pending
+HIST-00089,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-06,Fri,0,17,60,200,confirmed
+HIST-00090,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-06,Fri,0,17,60,200,confirmed
+HIST-00091,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-06,Fri,0,18,60,200,confirmed
+HIST-00092,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-06,Fri,0,19,60,200,confirmed
+HIST-00093,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-06,Fri,0,20,60,200,confirmed
+HIST-00094,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-06,Fri,0,20,60,200,confirmed
+HIST-00095,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-06,Fri,0,12,60,800,confirmed
+HIST-00096,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-06,Fri,0,15,60,800,confirmed
+HIST-00097,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-06,Fri,0,16,60,800,confirmed
+HIST-00098,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-06,Fri,0,18,60,800,confirmed
+HIST-00099,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-06,Fri,0,18,60,800,pending
+HIST-00100,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-06,Fri,0,20,60,800,confirmed
+HIST-00101,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-06,Fri,0,21,60,800,confirmed
+HIST-00102,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-06,Fri,0,6,90,600,confirmed
+HIST-00103,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-06,Fri,0,7,90,600,confirmed
+HIST-00104,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-06,Fri,0,8,90,600,confirmed
+HIST-00105,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-06,Fri,0,8,90,600,confirmed
+HIST-00106,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-06,Fri,0,11,90,600,confirmed
+HIST-00107,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-06,Fri,0,15,90,600,confirmed
+HIST-00108,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-06,Fri,0,16,90,600,confirmed
+HIST-00109,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-06,Fri,0,17,90,600,confirmed
+HIST-00110,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-06,Fri,0,6,60,400,confirmed
+HIST-00111,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-06,Fri,0,7,60,400,confirmed
+HIST-00112,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-06,Fri,0,8,60,400,confirmed
+HIST-00113,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-06,Fri,0,9,60,400,confirmed
+HIST-00114,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-06,Fri,0,10,60,400,confirmed
+HIST-00115,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-06,Fri,0,17,60,400,pending
+HIST-00116,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-06,Fri,0,18,60,400,confirmed
+HIST-00117,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-06,Fri,0,19,60,400,confirmed
+HIST-00118,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-06,Fri,0,19,60,400,pending
+HIST-00119,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-06,Fri,0,20,60,400,confirmed
+HIST-00120,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-06,Fri,0,20,60,400,pending
+HIST-00121,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-07,Sat,1,6,60,500,cancelled
+HIST-00122,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-07,Sat,1,6,60,500,confirmed
+HIST-00123,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-07,Sat,1,7,60,500,confirmed
+HIST-00124,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-07,Sat,1,8,60,500,confirmed
+HIST-00125,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-07,Sat,1,9,60,500,confirmed
+HIST-00126,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-07,Sat,1,16,60,500,confirmed
+HIST-00127,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-07,Sat,1,16,60,500,confirmed
+HIST-00128,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-07,Sat,1,17,60,500,confirmed
+HIST-00129,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-07,Sat,1,17,60,500,rejected
+HIST-00130,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-07,Sat,1,18,60,500,pending
+HIST-00131,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-07,Sat,1,18,60,500,confirmed
+HIST-00132,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-07,Sat,1,19,60,500,confirmed
+HIST-00133,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-07,Sat,1,19,60,500,confirmed
+HIST-00134,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-07,Sat,1,20,60,500,pending
+HIST-00135,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-07,Sat,1,20,60,500,confirmed
+HIST-00136,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,6,60,200,confirmed
+HIST-00137,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,6,60,200,confirmed
+HIST-00138,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,6,60,200,rejected
+HIST-00139,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,7,60,200,confirmed
+HIST-00140,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,8,60,200,rejected
+HIST-00141,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,8,60,200,confirmed
+HIST-00142,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,8,60,200,confirmed
+HIST-00143,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,9,60,200,confirmed
+HIST-00144,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,10,60,200,confirmed
+HIST-00145,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,10,60,200,confirmed
+HIST-00146,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,10,60,200,confirmed
+HIST-00147,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,11,60,200,confirmed
+HIST-00148,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,14,60,200,confirmed
+HIST-00149,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,16,60,200,confirmed
+HIST-00150,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,17,60,200,confirmed
+HIST-00151,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,17,60,200,confirmed
+HIST-00152,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,18,60,200,cancelled
+HIST-00153,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,18,60,200,rejected
+HIST-00154,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,19,60,200,confirmed
+HIST-00155,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,19,60,200,confirmed
+HIST-00156,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,19,60,200,cancelled
+HIST-00157,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,20,60,200,confirmed
+HIST-00158,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,20,60,200,confirmed
+HIST-00159,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,20,60,200,confirmed
+HIST-00160,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,20,60,200,confirmed
+HIST-00161,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,21,60,200,cancelled
+HIST-00162,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-07,Sat,1,21,60,200,confirmed
+HIST-00163,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-07,Sat,1,6,60,800,confirmed
+HIST-00164,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-07,Sat,1,7,60,800,rejected
+HIST-00165,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-07,Sat,1,9,60,800,confirmed
+HIST-00166,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-07,Sat,1,10,60,800,cancelled
+HIST-00167,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-07,Sat,1,11,60,800,rejected
+HIST-00168,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-07,Sat,1,13,60,800,rejected
+HIST-00169,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-07,Sat,1,16,60,800,rejected
+HIST-00170,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-07,Sat,1,17,60,800,cancelled
+HIST-00171,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-07,Sat,1,18,60,800,confirmed
+HIST-00172,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-07,Sat,1,19,60,800,confirmed
+HIST-00173,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-07,Sat,1,20,60,800,confirmed
+HIST-00174,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-07,Sat,1,20,60,800,rejected
+HIST-00175,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-07,Sat,1,21,60,800,confirmed
+HIST-00176,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-07,Sat,1,6,90,600,confirmed
+HIST-00177,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-07,Sat,1,7,90,600,confirmed
+HIST-00178,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-07,Sat,1,8,90,600,confirmed
+HIST-00179,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-07,Sat,1,11,90,600,pending
+HIST-00180,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-07,Sat,1,17,90,600,confirmed
+HIST-00181,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-07,Sat,1,17,90,600,confirmed
+HIST-00182,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-07,Sat,1,6,60,400,confirmed
+HIST-00183,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-07,Sat,1,6,60,400,cancelled
+HIST-00184,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-07,Sat,1,7,60,400,confirmed
+HIST-00185,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-07,Sat,1,8,60,400,confirmed
+HIST-00186,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-07,Sat,1,9,60,400,confirmed
+HIST-00187,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-07,Sat,1,10,60,400,confirmed
+HIST-00188,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-07,Sat,1,11,60,400,pending
+HIST-00189,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-07,Sat,1,11,60,400,confirmed
+HIST-00190,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-07,Sat,1,12,60,400,confirmed
+HIST-00191,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-07,Sat,1,13,60,400,confirmed
+HIST-00192,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-07,Sat,1,16,60,400,pending
+HIST-00193,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-07,Sat,1,16,60,400,confirmed
+HIST-00194,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-07,Sat,1,17,60,400,confirmed
+HIST-00195,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-07,Sat,1,17,60,400,confirmed
+HIST-00196,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-07,Sat,1,18,60,400,confirmed
+HIST-00197,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-07,Sat,1,19,60,400,confirmed
+HIST-00198,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-07,Sat,1,19,60,400,confirmed
+HIST-00199,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-07,Sat,1,19,60,400,confirmed
+HIST-00200,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-07,Sat,1,20,60,400,confirmed
+HIST-00201,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-07,Sat,1,20,60,400,confirmed
+HIST-00202,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-08,Sun,1,6,60,500,confirmed
+HIST-00203,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-08,Sun,1,10,60,500,confirmed
+HIST-00204,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-08,Sun,1,11,60,500,rejected
+HIST-00205,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-08,Sun,1,11,60,500,confirmed
+HIST-00206,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-08,Sun,1,17,60,500,confirmed
+HIST-00207,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-08,Sun,1,18,60,500,confirmed
+HIST-00208,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-08,Sun,1,18,60,500,confirmed
+HIST-00209,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-08,Sun,1,18,60,500,confirmed
+HIST-00210,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-08,Sun,1,19,60,500,confirmed
+HIST-00211,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-08,Sun,1,20,60,500,cancelled
+HIST-00212,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-08,Sun,1,20,60,500,confirmed
+HIST-00213,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,6,60,200,confirmed
+HIST-00214,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,6,60,200,confirmed
+HIST-00215,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,7,60,200,pending
+HIST-00216,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,7,60,200,confirmed
+HIST-00217,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,7,60,200,confirmed
+HIST-00218,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,8,60,200,confirmed
+HIST-00219,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,9,60,200,confirmed
+HIST-00220,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,9,60,200,cancelled
+HIST-00221,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,10,60,200,pending
+HIST-00222,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,11,60,200,confirmed
+HIST-00223,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,12,60,200,confirmed
+HIST-00224,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,13,60,200,confirmed
+HIST-00225,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,14,60,200,confirmed
+HIST-00226,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,14,60,200,confirmed
+HIST-00227,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,15,60,200,cancelled
+HIST-00228,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,16,60,200,confirmed
+HIST-00229,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,16,60,200,confirmed
+HIST-00230,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,16,60,200,confirmed
+HIST-00231,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,17,60,200,confirmed
+HIST-00232,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,17,60,200,confirmed
+HIST-00233,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,17,60,200,confirmed
+HIST-00234,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,18,60,200,confirmed
+HIST-00235,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,18,60,200,confirmed
+HIST-00236,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,19,60,200,confirmed
+HIST-00237,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,19,60,200,pending
+HIST-00238,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,19,60,200,confirmed
+HIST-00239,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,20,60,200,confirmed
+HIST-00240,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,20,60,200,confirmed
+HIST-00241,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,20,60,200,confirmed
+HIST-00242,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,21,60,200,confirmed
+HIST-00243,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-08,Sun,1,21,60,200,confirmed
+HIST-00244,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-08,Sun,1,6,60,800,rejected
+HIST-00245,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-08,Sun,1,8,60,800,confirmed
+HIST-00246,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-08,Sun,1,11,60,800,confirmed
+HIST-00247,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-08,Sun,1,13,60,800,confirmed
+HIST-00248,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-08,Sun,1,14,60,800,confirmed
+HIST-00249,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-08,Sun,1,16,60,800,confirmed
+HIST-00250,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-08,Sun,1,18,60,800,confirmed
+HIST-00251,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-08,Sun,1,19,60,800,pending
+HIST-00252,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-08,Sun,1,19,60,800,confirmed
+HIST-00253,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-08,Sun,1,6,90,600,cancelled
+HIST-00254,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-08,Sun,1,7,90,600,confirmed
+HIST-00255,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-08,Sun,1,7,90,600,confirmed
+HIST-00256,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-08,Sun,1,8,90,600,confirmed
+HIST-00257,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-08,Sun,1,8,90,600,confirmed
+HIST-00258,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-08,Sun,1,9,90,600,confirmed
+HIST-00259,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-08,Sun,1,9,90,600,confirmed
+HIST-00260,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-08,Sun,1,12,90,600,confirmed
+HIST-00261,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-08,Sun,1,12,90,600,confirmed
+HIST-00262,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-08,Sun,1,17,90,600,confirmed
+HIST-00263,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-08,Sun,1,6,60,400,confirmed
+HIST-00264,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-08,Sun,1,6,60,400,confirmed
+HIST-00265,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-08,Sun,1,6,60,400,confirmed
+HIST-00266,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-08,Sun,1,7,60,400,confirmed
+HIST-00267,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-08,Sun,1,7,60,400,confirmed
+HIST-00268,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-08,Sun,1,8,60,400,pending
+HIST-00269,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-08,Sun,1,9,60,400,pending
+HIST-00270,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-08,Sun,1,9,60,400,confirmed
+HIST-00271,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-08,Sun,1,11,60,400,confirmed
+HIST-00272,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-08,Sun,1,11,60,400,confirmed
+HIST-00273,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-08,Sun,1,12,60,400,pending
+HIST-00274,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-08,Sun,1,16,60,400,confirmed
+HIST-00275,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-08,Sun,1,18,60,400,confirmed
+HIST-00276,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-08,Sun,1,18,60,400,confirmed
+HIST-00277,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-08,Sun,1,18,60,400,confirmed
+HIST-00278,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-08,Sun,1,19,60,400,confirmed
+HIST-00279,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-08,Sun,1,19,60,400,confirmed
+HIST-00280,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-08,Sun,1,20,60,400,confirmed
+HIST-00281,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-08,Sun,1,20,60,400,confirmed
+HIST-00282,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-09,Mon,0,6,60,500,confirmed
+HIST-00283,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-09,Mon,0,7,60,500,confirmed
+HIST-00284,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-09,Mon,0,7,60,500,confirmed
+HIST-00285,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-09,Mon,0,8,60,500,pending
+HIST-00286,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-09,Mon,0,8,60,500,confirmed
+HIST-00287,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-09,Mon,0,16,60,500,confirmed
+HIST-00288,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-09,Mon,0,17,60,500,confirmed
+HIST-00289,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-09,Mon,0,18,60,500,confirmed
+HIST-00290,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-09,Mon,0,19,60,500,confirmed
+HIST-00291,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-09,Mon,0,19,60,500,confirmed
+HIST-00292,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-09,Mon,0,6,60,200,rejected
+HIST-00293,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-09,Mon,0,6,60,200,confirmed
+HIST-00294,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-09,Mon,0,6,60,200,confirmed
+HIST-00295,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-09,Mon,0,7,60,200,confirmed
+HIST-00296,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-09,Mon,0,7,60,200,confirmed
+HIST-00297,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-09,Mon,0,10,60,200,confirmed
+HIST-00298,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-09,Mon,0,11,60,200,confirmed
+HIST-00299,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-09,Mon,0,11,60,200,confirmed
+HIST-00300,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-09,Mon,0,12,60,200,confirmed
+HIST-00301,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-09,Mon,0,16,60,200,confirmed
+HIST-00302,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-09,Mon,0,18,60,200,confirmed
+HIST-00303,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-09,Mon,0,18,60,200,confirmed
+HIST-00304,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-09,Mon,0,19,60,200,confirmed
+HIST-00305,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-09,Mon,0,20,60,200,pending
+HIST-00306,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-09,Mon,0,21,60,200,cancelled
+HIST-00307,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-09,Mon,0,21,60,200,confirmed
+HIST-00308,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-09,Mon,0,6,60,800,confirmed
+HIST-00309,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-09,Mon,0,7,60,800,confirmed
+HIST-00310,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-09,Mon,0,7,60,800,confirmed
+HIST-00311,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-09,Mon,0,8,60,800,cancelled
+HIST-00312,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-09,Mon,0,10,60,800,confirmed
+HIST-00313,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-09,Mon,0,11,60,800,confirmed
+HIST-00314,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-09,Mon,0,15,60,800,confirmed
+HIST-00315,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-09,Mon,0,16,60,800,confirmed
+HIST-00316,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-09,Mon,0,17,60,800,confirmed
+HIST-00317,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-09,Mon,0,18,60,800,confirmed
+HIST-00318,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-09,Mon,0,19,60,800,confirmed
+HIST-00319,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-09,Mon,0,19,60,800,confirmed
+HIST-00320,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-09,Mon,0,6,90,600,confirmed
+HIST-00321,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-09,Mon,0,6,90,600,confirmed
+HIST-00322,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-09,Mon,0,8,90,600,confirmed
+HIST-00323,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-09,Mon,0,8,90,600,confirmed
+HIST-00324,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-09,Mon,0,10,90,600,confirmed
+HIST-00325,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-09,Mon,0,11,90,600,confirmed
+HIST-00326,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-09,Mon,0,12,90,600,rejected
+HIST-00327,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-09,Mon,0,8,60,400,confirmed
+HIST-00328,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-09,Mon,0,9,60,400,confirmed
+HIST-00329,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-09,Mon,0,11,60,400,confirmed
+HIST-00330,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-09,Mon,0,13,60,400,confirmed
+HIST-00331,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-09,Mon,0,16,60,400,confirmed
+HIST-00332,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-09,Mon,0,16,60,400,confirmed
+HIST-00333,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-09,Mon,0,18,60,400,confirmed
+HIST-00334,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-09,Mon,0,19,60,400,confirmed
+HIST-00335,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-09,Mon,0,20,60,400,confirmed
+HIST-00336,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-10,Tue,0,6,60,500,confirmed
+HIST-00337,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-10,Tue,0,6,60,500,rejected
+HIST-00338,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-10,Tue,0,7,60,500,confirmed
+HIST-00339,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-10,Tue,0,9,60,500,pending
+HIST-00340,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-10,Tue,0,10,60,500,confirmed
+HIST-00341,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-10,Tue,0,14,60,500,confirmed
+HIST-00342,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-10,Tue,0,16,60,500,rejected
+HIST-00343,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-10,Tue,0,18,60,500,confirmed
+HIST-00344,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-10,Tue,0,19,60,500,pending
+HIST-00345,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-10,Tue,0,19,60,500,confirmed
+HIST-00346,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-10,Tue,0,20,60,500,confirmed
+HIST-00347,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-10,Tue,0,6,60,200,confirmed
+HIST-00348,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-10,Tue,0,6,60,200,confirmed
+HIST-00349,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-10,Tue,0,6,60,200,confirmed
+HIST-00350,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-10,Tue,0,7,60,200,confirmed
+HIST-00351,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-10,Tue,0,8,60,200,confirmed
+HIST-00352,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-10,Tue,0,8,60,200,confirmed
+HIST-00353,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-10,Tue,0,9,60,200,confirmed
+HIST-00354,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-10,Tue,0,9,60,200,confirmed
+HIST-00355,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-10,Tue,0,10,60,200,confirmed
+HIST-00356,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-10,Tue,0,14,60,200,confirmed
+HIST-00357,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-10,Tue,0,14,60,200,confirmed
+HIST-00358,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-10,Tue,0,16,60,200,confirmed
+HIST-00359,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-10,Tue,0,17,60,200,confirmed
+HIST-00360,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-10,Tue,0,18,60,200,confirmed
+HIST-00361,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-10,Tue,0,18,60,200,pending
+HIST-00362,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-10,Tue,0,18,60,200,confirmed
+HIST-00363,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-10,Tue,0,19,60,200,confirmed
+HIST-00364,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-10,Tue,0,19,60,200,confirmed
+HIST-00365,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-10,Tue,0,20,60,200,confirmed
+HIST-00366,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-10,Tue,0,20,60,200,rejected
+HIST-00367,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-10,Tue,0,21,60,200,pending
+HIST-00368,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-10,Tue,0,21,60,200,confirmed
+HIST-00369,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-10,Tue,0,10,60,800,confirmed
+HIST-00370,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-10,Tue,0,11,60,800,rejected
+HIST-00371,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-10,Tue,0,14,60,800,confirmed
+HIST-00372,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-10,Tue,0,17,60,800,confirmed
+HIST-00373,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-10,Tue,0,18,60,800,confirmed
+HIST-00374,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-10,Tue,0,18,60,800,confirmed
+HIST-00375,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-10,Tue,0,19,60,800,confirmed
+HIST-00376,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-10,Tue,0,21,60,800,confirmed
+HIST-00377,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-10,Tue,0,8,90,600,pending
+HIST-00378,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-10,Tue,0,9,90,600,cancelled
+HIST-00379,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-10,Tue,0,9,90,600,confirmed
+HIST-00380,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-10,Tue,0,10,90,600,confirmed
+HIST-00381,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-10,Tue,0,10,90,600,confirmed
+HIST-00382,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-10,Tue,0,17,90,600,confirmed
+HIST-00383,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-10,Tue,0,6,60,400,confirmed
+HIST-00384,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-10,Tue,0,7,60,400,confirmed
+HIST-00385,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-10,Tue,0,7,60,400,confirmed
+HIST-00386,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-10,Tue,0,8,60,400,confirmed
+HIST-00387,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-10,Tue,0,17,60,400,confirmed
+HIST-00388,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-10,Tue,0,18,60,400,cancelled
+HIST-00389,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-10,Tue,0,19,60,400,confirmed
+HIST-00390,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-10,Tue,0,20,60,400,confirmed
+HIST-00391,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-10,Tue,0,20,60,400,cancelled
+HIST-00392,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-11,Wed,0,6,60,500,confirmed
+HIST-00393,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-11,Wed,0,7,60,500,pending
+HIST-00394,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-11,Wed,0,8,60,500,confirmed
+HIST-00395,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-11,Wed,0,10,60,500,confirmed
+HIST-00396,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-11,Wed,0,11,60,500,rejected
+HIST-00397,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-11,Wed,0,17,60,500,pending
+HIST-00398,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-11,Wed,0,18,60,500,confirmed
+HIST-00399,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-11,Wed,0,19,60,500,confirmed
+HIST-00400,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-11,Wed,0,19,60,500,confirmed
+HIST-00401,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-11,Wed,0,19,60,500,confirmed
+HIST-00402,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-11,Wed,0,20,60,500,confirmed
+HIST-00403,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-11,Wed,0,6,60,200,confirmed
+HIST-00404,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-11,Wed,0,6,60,200,confirmed
+HIST-00405,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-11,Wed,0,7,60,200,confirmed
+HIST-00406,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-11,Wed,0,8,60,200,confirmed
+HIST-00407,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-11,Wed,0,8,60,200,confirmed
+HIST-00408,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-11,Wed,0,11,60,200,confirmed
+HIST-00409,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-11,Wed,0,12,60,200,confirmed
+HIST-00410,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-11,Wed,0,12,60,200,confirmed
+HIST-00411,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-11,Wed,0,14,60,200,confirmed
+HIST-00412,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-11,Wed,0,16,60,200,confirmed
+HIST-00413,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-11,Wed,0,17,60,200,confirmed
+HIST-00414,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-11,Wed,0,18,60,200,cancelled
+HIST-00415,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-11,Wed,0,18,60,200,confirmed
+HIST-00416,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-11,Wed,0,19,60,200,confirmed
+HIST-00417,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-11,Wed,0,20,60,200,cancelled
+HIST-00418,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-11,Wed,0,20,60,200,confirmed
+HIST-00419,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-11,Wed,0,6,60,800,confirmed
+HIST-00420,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-11,Wed,0,7,60,800,confirmed
+HIST-00421,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-11,Wed,0,7,60,800,confirmed
+HIST-00422,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-11,Wed,0,11,60,800,confirmed
+HIST-00423,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-11,Wed,0,12,60,800,confirmed
+HIST-00424,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-11,Wed,0,13,60,800,confirmed
+HIST-00425,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-11,Wed,0,15,60,800,confirmed
+HIST-00426,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-11,Wed,0,18,60,800,confirmed
+HIST-00427,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-11,Wed,0,18,60,800,confirmed
+HIST-00428,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-11,Wed,0,18,60,800,confirmed
+HIST-00429,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-11,Wed,0,19,60,800,cancelled
+HIST-00430,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-11,Wed,0,6,90,600,confirmed
+HIST-00431,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-11,Wed,0,8,90,600,confirmed
+HIST-00432,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-11,Wed,0,10,90,600,confirmed
+HIST-00433,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-11,Wed,0,17,90,600,confirmed
+HIST-00434,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-11,Wed,0,6,60,400,confirmed
+HIST-00435,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-11,Wed,0,7,60,400,confirmed
+HIST-00436,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-11,Wed,0,8,60,400,confirmed
+HIST-00437,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-11,Wed,0,8,60,400,confirmed
+HIST-00438,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-11,Wed,0,9,60,400,confirmed
+HIST-00439,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-11,Wed,0,16,60,400,confirmed
+HIST-00440,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-11,Wed,0,17,60,400,confirmed
+HIST-00441,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-11,Wed,0,18,60,400,confirmed
+HIST-00442,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-11,Wed,0,19,60,400,pending
+HIST-00443,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-11,Wed,0,19,60,400,cancelled
+HIST-00444,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-11,Wed,0,20,60,400,pending
+HIST-00445,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-12,Thu,0,6,60,500,confirmed
+HIST-00446,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-12,Thu,0,6,60,500,confirmed
+HIST-00447,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-12,Thu,0,8,60,500,confirmed
+HIST-00448,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-12,Thu,0,9,60,500,rejected
+HIST-00449,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-12,Thu,0,10,60,500,confirmed
+HIST-00450,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-12,Thu,0,11,60,500,confirmed
+HIST-00451,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-12,Thu,0,11,60,500,confirmed
+HIST-00452,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-12,Thu,0,16,60,500,confirmed
+HIST-00453,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-12,Thu,0,17,60,500,confirmed
+HIST-00454,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-12,Thu,0,17,60,500,confirmed
+HIST-00455,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-12,Thu,0,18,60,500,pending
+HIST-00456,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-12,Thu,0,19,60,500,confirmed
+HIST-00457,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-12,Thu,0,19,60,500,pending
+HIST-00458,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-12,Thu,0,20,60,500,confirmed
+HIST-00459,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-12,Thu,0,6,60,200,cancelled
+HIST-00460,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-12,Thu,0,7,60,200,confirmed
+HIST-00461,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-12,Thu,0,8,60,200,pending
+HIST-00462,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-12,Thu,0,8,60,200,confirmed
+HIST-00463,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-12,Thu,0,8,60,200,cancelled
+HIST-00464,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-12,Thu,0,9,60,200,confirmed
+HIST-00465,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-12,Thu,0,10,60,200,pending
+HIST-00466,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-12,Thu,0,12,60,200,confirmed
+HIST-00467,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-12,Thu,0,14,60,200,confirmed
+HIST-00468,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-12,Thu,0,15,60,200,confirmed
+HIST-00469,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-12,Thu,0,16,60,200,confirmed
+HIST-00470,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-12,Thu,0,16,60,200,confirmed
+HIST-00471,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-12,Thu,0,17,60,200,confirmed
+HIST-00472,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-12,Thu,0,17,60,200,confirmed
+HIST-00473,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-12,Thu,0,18,60,200,confirmed
+HIST-00474,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-12,Thu,0,18,60,200,confirmed
+HIST-00475,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-12,Thu,0,18,60,200,confirmed
+HIST-00476,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-12,Thu,0,19,60,200,confirmed
+HIST-00477,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-12,Thu,0,20,60,200,confirmed
+HIST-00478,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-12,Thu,0,20,60,200,confirmed
+HIST-00479,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-12,Thu,0,20,60,200,confirmed
+HIST-00480,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-12,Thu,0,20,60,200,confirmed
+HIST-00481,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-12,Thu,0,21,60,200,confirmed
+HIST-00482,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-12,Thu,0,21,60,200,confirmed
+HIST-00483,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-12,Thu,0,21,60,200,confirmed
+HIST-00484,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-12,Thu,0,6,60,800,confirmed
+HIST-00485,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-12,Thu,0,9,60,800,cancelled
+HIST-00486,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-12,Thu,0,19,60,800,confirmed
+HIST-00487,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-12,Thu,0,20,60,800,rejected
+HIST-00488,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-12,Thu,0,8,90,600,confirmed
+HIST-00489,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-12,Thu,0,10,90,600,confirmed
+HIST-00490,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-12,Thu,0,12,90,600,confirmed
+HIST-00491,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-12,Thu,0,15,90,600,confirmed
+HIST-00492,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-12,Thu,0,16,90,600,cancelled
+HIST-00493,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-12,Thu,0,17,90,600,confirmed
+HIST-00494,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-12,Thu,0,7,60,400,confirmed
+HIST-00495,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-12,Thu,0,7,60,400,confirmed
+HIST-00496,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-12,Thu,0,9,60,400,confirmed
+HIST-00497,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-12,Thu,0,10,60,400,confirmed
+HIST-00498,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-12,Thu,0,11,60,400,confirmed
+HIST-00499,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-12,Thu,0,12,60,400,confirmed
+HIST-00500,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-12,Thu,0,14,60,400,confirmed
+HIST-00501,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-12,Thu,0,16,60,400,confirmed
+HIST-00502,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-12,Thu,0,18,60,400,confirmed
+HIST-00503,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-12,Thu,0,19,60,400,confirmed
+HIST-00504,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-12,Thu,0,20,60,400,confirmed
+HIST-00505,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-12,Thu,0,20,60,400,confirmed
+HIST-00506,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-12,Thu,0,20,60,400,confirmed
+HIST-00507,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-13,Fri,0,6,60,500,confirmed
+HIST-00508,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-13,Fri,0,7,60,500,confirmed
+HIST-00509,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-13,Fri,0,9,60,500,confirmed
+HIST-00510,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-13,Fri,0,10,60,500,confirmed
+HIST-00511,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-13,Fri,0,10,60,500,rejected
+HIST-00512,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-13,Fri,0,13,60,500,confirmed
+HIST-00513,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-13,Fri,0,16,60,500,confirmed
+HIST-00514,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-13,Fri,0,16,60,500,pending
+HIST-00515,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-13,Fri,0,17,60,500,confirmed
+HIST-00516,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-13,Fri,0,18,60,500,pending
+HIST-00517,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-13,Fri,0,19,60,500,confirmed
+HIST-00518,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-13,Fri,0,20,60,500,rejected
+HIST-00519,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-13,Fri,0,20,60,500,confirmed
+HIST-00520,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-13,Fri,0,6,60,200,confirmed
+HIST-00521,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-13,Fri,0,6,60,200,confirmed
+HIST-00522,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-13,Fri,0,7,60,200,confirmed
+HIST-00523,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-13,Fri,0,7,60,200,confirmed
+HIST-00524,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-13,Fri,0,7,60,200,confirmed
+HIST-00525,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-13,Fri,0,7,60,200,confirmed
+HIST-00526,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-13,Fri,0,8,60,200,pending
+HIST-00527,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-13,Fri,0,8,60,200,rejected
+HIST-00528,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-13,Fri,0,8,60,200,confirmed
+HIST-00529,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-13,Fri,0,9,60,200,rejected
+HIST-00530,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-13,Fri,0,10,60,200,confirmed
+HIST-00531,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-13,Fri,0,13,60,200,confirmed
+HIST-00532,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-13,Fri,0,15,60,200,confirmed
+HIST-00533,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-13,Fri,0,16,60,200,confirmed
+HIST-00534,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-13,Fri,0,17,60,200,confirmed
+HIST-00535,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-13,Fri,0,17,60,200,confirmed
+HIST-00536,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-13,Fri,0,18,60,200,confirmed
+HIST-00537,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-13,Fri,0,18,60,200,confirmed
+HIST-00538,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-13,Fri,0,19,60,200,confirmed
+HIST-00539,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-13,Fri,0,19,60,200,confirmed
+HIST-00540,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-13,Fri,0,20,60,200,confirmed
+HIST-00541,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-13,Fri,0,20,60,200,confirmed
+HIST-00542,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-13,Fri,0,21,60,200,confirmed
+HIST-00543,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-13,Fri,0,21,60,200,cancelled
+HIST-00544,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-13,Fri,0,6,60,800,confirmed
+HIST-00545,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-13,Fri,0,7,60,800,confirmed
+HIST-00546,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-13,Fri,0,8,60,800,confirmed
+HIST-00547,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-13,Fri,0,8,60,800,confirmed
+HIST-00548,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-13,Fri,0,10,60,800,confirmed
+HIST-00549,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-13,Fri,0,10,60,800,confirmed
+HIST-00550,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-13,Fri,0,11,60,800,confirmed
+HIST-00551,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-13,Fri,0,14,60,800,confirmed
+HIST-00552,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-13,Fri,0,16,60,800,confirmed
+HIST-00553,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-13,Fri,0,18,60,800,confirmed
+HIST-00554,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-13,Fri,0,18,60,800,confirmed
+HIST-00555,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-13,Fri,0,6,90,600,confirmed
+HIST-00556,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-13,Fri,0,8,90,600,confirmed
+HIST-00557,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-13,Fri,0,10,90,600,confirmed
+HIST-00558,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-13,Fri,0,12,90,600,confirmed
+HIST-00559,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-13,Fri,0,13,90,600,confirmed
+HIST-00560,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-13,Fri,0,13,90,600,confirmed
+HIST-00561,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-13,Fri,0,16,90,600,confirmed
+HIST-00562,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-13,Fri,0,7,60,400,pending
+HIST-00563,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-13,Fri,0,8,60,400,confirmed
+HIST-00564,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-13,Fri,0,8,60,400,confirmed
+HIST-00565,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-13,Fri,0,10,60,400,confirmed
+HIST-00566,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-13,Fri,0,14,60,400,confirmed
+HIST-00567,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-13,Fri,0,15,60,400,confirmed
+HIST-00568,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-13,Fri,0,17,60,400,confirmed
+HIST-00569,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-13,Fri,0,18,60,400,confirmed
+HIST-00570,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-13,Fri,0,19,60,400,confirmed
+HIST-00571,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-13,Fri,0,19,60,400,confirmed
+HIST-00572,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-13,Fri,0,20,60,400,confirmed
+HIST-00573,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-14,Sat,1,6,60,500,confirmed
+HIST-00574,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-14,Sat,1,7,60,500,confirmed
+HIST-00575,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-14,Sat,1,7,60,500,confirmed
+HIST-00576,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-14,Sat,1,8,60,500,confirmed
+HIST-00577,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-14,Sat,1,8,60,500,rejected
+HIST-00578,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-14,Sat,1,9,60,500,confirmed
+HIST-00579,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-14,Sat,1,11,60,500,confirmed
+HIST-00580,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-14,Sat,1,11,60,500,confirmed
+HIST-00581,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-14,Sat,1,14,60,500,confirmed
+HIST-00582,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-14,Sat,1,16,60,500,confirmed
+HIST-00583,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-14,Sat,1,17,60,500,confirmed
+HIST-00584,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-14,Sat,1,18,60,500,rejected
+HIST-00585,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-14,Sat,1,18,60,500,confirmed
+HIST-00586,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-14,Sat,1,18,60,500,confirmed
+HIST-00587,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-14,Sat,1,19,60,500,confirmed
+HIST-00588,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-14,Sat,1,20,60,500,confirmed
+HIST-00589,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-14,Sat,1,20,60,500,confirmed
+HIST-00590,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,6,60,200,rejected
+HIST-00591,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,6,60,200,confirmed
+HIST-00592,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,7,60,200,confirmed
+HIST-00593,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,7,60,200,confirmed
+HIST-00594,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,8,60,200,confirmed
+HIST-00595,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,8,60,200,confirmed
+HIST-00596,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,8,60,200,confirmed
+HIST-00597,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,10,60,200,confirmed
+HIST-00598,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,10,60,200,confirmed
+HIST-00599,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,10,60,200,pending
+HIST-00600,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,11,60,200,confirmed
+HIST-00601,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,13,60,200,confirmed
+HIST-00602,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,15,60,200,confirmed
+HIST-00603,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,15,60,200,pending
+HIST-00604,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,16,60,200,confirmed
+HIST-00605,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,17,60,200,confirmed
+HIST-00606,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,17,60,200,confirmed
+HIST-00607,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,18,60,200,confirmed
+HIST-00608,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,18,60,200,confirmed
+HIST-00609,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,19,60,200,confirmed
+HIST-00610,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,19,60,200,confirmed
+HIST-00611,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,19,60,200,confirmed
+HIST-00612,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,20,60,200,confirmed
+HIST-00613,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,20,60,200,confirmed
+HIST-00614,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,20,60,200,confirmed
+HIST-00615,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,21,60,200,confirmed
+HIST-00616,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,21,60,200,confirmed
+HIST-00617,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-14,Sat,1,21,60,200,pending
+HIST-00618,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-14,Sat,1,8,60,800,cancelled
+HIST-00619,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-14,Sat,1,9,60,800,confirmed
+HIST-00620,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-14,Sat,1,10,60,800,confirmed
+HIST-00621,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-14,Sat,1,12,60,800,confirmed
+HIST-00622,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-14,Sat,1,14,60,800,pending
+HIST-00623,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-14,Sat,1,16,60,800,confirmed
+HIST-00624,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-14,Sat,1,17,60,800,confirmed
+HIST-00625,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-14,Sat,1,19,60,800,confirmed
+HIST-00626,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-14,Sat,1,20,60,800,confirmed
+HIST-00627,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-14,Sat,1,20,60,800,confirmed
+HIST-00628,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-14,Sat,1,20,60,800,confirmed
+HIST-00629,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-14,Sat,1,21,60,800,confirmed
+HIST-00630,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-14,Sat,1,21,60,800,confirmed
+HIST-00631,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-14,Sat,1,6,90,600,confirmed
+HIST-00632,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-14,Sat,1,10,90,600,confirmed
+HIST-00633,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-14,Sat,1,10,90,600,cancelled
+HIST-00634,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-14,Sat,1,16,90,600,rejected
+HIST-00635,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-14,Sat,1,17,90,600,cancelled
+HIST-00636,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-14,Sat,1,6,60,400,cancelled
+HIST-00637,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-14,Sat,1,6,60,400,confirmed
+HIST-00638,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-14,Sat,1,7,60,400,confirmed
+HIST-00639,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-14,Sat,1,8,60,400,confirmed
+HIST-00640,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-14,Sat,1,9,60,400,confirmed
+HIST-00641,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-14,Sat,1,10,60,400,confirmed
+HIST-00642,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-14,Sat,1,10,60,400,confirmed
+HIST-00643,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-14,Sat,1,10,60,400,confirmed
+HIST-00644,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-14,Sat,1,12,60,400,confirmed
+HIST-00645,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-14,Sat,1,14,60,400,confirmed
+HIST-00646,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-14,Sat,1,15,60,400,confirmed
+HIST-00647,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-14,Sat,1,16,60,400,cancelled
+HIST-00648,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-14,Sat,1,17,60,400,confirmed
+HIST-00649,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-14,Sat,1,18,60,400,pending
+HIST-00650,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-14,Sat,1,18,60,400,confirmed
+HIST-00651,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-14,Sat,1,19,60,400,confirmed
+HIST-00652,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-14,Sat,1,19,60,400,confirmed
+HIST-00653,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-14,Sat,1,19,60,400,confirmed
+HIST-00654,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-14,Sat,1,20,60,400,confirmed
+HIST-00655,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-14,Sat,1,20,60,400,confirmed
+HIST-00656,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-14,Sat,1,20,60,400,pending
+HIST-00657,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-15,Sun,1,6,60,500,confirmed
+HIST-00658,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-15,Sun,1,6,60,500,confirmed
+HIST-00659,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-15,Sun,1,6,60,500,confirmed
+HIST-00660,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-15,Sun,1,7,60,500,confirmed
+HIST-00661,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-15,Sun,1,7,60,500,confirmed
+HIST-00662,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-15,Sun,1,7,60,500,pending
+HIST-00663,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-15,Sun,1,8,60,500,confirmed
+HIST-00664,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-15,Sun,1,8,60,500,confirmed
+HIST-00665,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-15,Sun,1,8,60,500,confirmed
+HIST-00666,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-15,Sun,1,9,60,500,confirmed
+HIST-00667,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-15,Sun,1,10,60,500,confirmed
+HIST-00668,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-15,Sun,1,10,60,500,confirmed
+HIST-00669,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-15,Sun,1,11,60,500,confirmed
+HIST-00670,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-15,Sun,1,16,60,500,confirmed
+HIST-00671,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-15,Sun,1,18,60,500,confirmed
+HIST-00672,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-15,Sun,1,18,60,500,rejected
+HIST-00673,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-15,Sun,1,19,60,500,confirmed
+HIST-00674,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-15,Sun,1,20,60,500,confirmed
+HIST-00675,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,6,60,200,confirmed
+HIST-00676,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,7,60,200,confirmed
+HIST-00677,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,7,60,200,pending
+HIST-00678,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,7,60,200,confirmed
+HIST-00679,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,7,60,200,confirmed
+HIST-00680,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,8,60,200,confirmed
+HIST-00681,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,8,60,200,confirmed
+HIST-00682,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,8,60,200,cancelled
+HIST-00683,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,8,60,200,cancelled
+HIST-00684,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,9,60,200,confirmed
+HIST-00685,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,9,60,200,confirmed
+HIST-00686,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,10,60,200,confirmed
+HIST-00687,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,11,60,200,pending
+HIST-00688,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,11,60,200,confirmed
+HIST-00689,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,13,60,200,confirmed
+HIST-00690,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,14,60,200,rejected
+HIST-00691,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,14,60,200,confirmed
+HIST-00692,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,16,60,200,confirmed
+HIST-00693,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,16,60,200,pending
+HIST-00694,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,17,60,200,confirmed
+HIST-00695,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,17,60,200,confirmed
+HIST-00696,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,18,60,200,pending
+HIST-00697,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,18,60,200,pending
+HIST-00698,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,19,60,200,confirmed
+HIST-00699,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,19,60,200,pending
+HIST-00700,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,19,60,200,confirmed
+HIST-00701,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,20,60,200,confirmed
+HIST-00702,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,20,60,200,confirmed
+HIST-00703,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,20,60,200,pending
+HIST-00704,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,20,60,200,confirmed
+HIST-00705,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,21,60,200,confirmed
+HIST-00706,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-15,Sun,1,21,60,200,confirmed
+HIST-00707,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-15,Sun,1,6,60,800,rejected
+HIST-00708,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-15,Sun,1,6,60,800,pending
+HIST-00709,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-15,Sun,1,7,60,800,confirmed
+HIST-00710,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-15,Sun,1,8,60,800,confirmed
+HIST-00711,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-15,Sun,1,10,60,800,confirmed
+HIST-00712,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-15,Sun,1,14,60,800,confirmed
+HIST-00713,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-15,Sun,1,16,60,800,confirmed
+HIST-00714,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-15,Sun,1,16,60,800,rejected
+HIST-00715,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-15,Sun,1,17,60,800,confirmed
+HIST-00716,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-15,Sun,1,18,60,800,confirmed
+HIST-00717,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-15,Sun,1,18,60,800,cancelled
+HIST-00718,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-15,Sun,1,21,60,800,confirmed
+HIST-00719,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-15,Sun,1,6,90,600,confirmed
+HIST-00720,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-15,Sun,1,6,90,600,confirmed
+HIST-00721,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-15,Sun,1,7,90,600,confirmed
+HIST-00722,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-15,Sun,1,8,90,600,pending
+HIST-00723,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-15,Sun,1,9,90,600,confirmed
+HIST-00724,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-15,Sun,1,10,90,600,confirmed
+HIST-00725,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-15,Sun,1,10,90,600,confirmed
+HIST-00726,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-15,Sun,1,11,90,600,confirmed
+HIST-00727,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-15,Sun,1,15,90,600,pending
+HIST-00728,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-15,Sun,1,16,90,600,confirmed
+HIST-00729,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-15,Sun,1,17,90,600,confirmed
+HIST-00730,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-15,Sun,1,17,90,600,confirmed
+HIST-00731,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-15,Sun,1,6,60,400,confirmed
+HIST-00732,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-15,Sun,1,6,60,400,confirmed
+HIST-00733,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-15,Sun,1,7,60,400,confirmed
+HIST-00734,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-15,Sun,1,8,60,400,confirmed
+HIST-00735,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-15,Sun,1,8,60,400,confirmed
+HIST-00736,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-15,Sun,1,10,60,400,confirmed
+HIST-00737,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-15,Sun,1,11,60,400,confirmed
+HIST-00738,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-15,Sun,1,12,60,400,pending
+HIST-00739,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-15,Sun,1,15,60,400,confirmed
+HIST-00740,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-15,Sun,1,16,60,400,confirmed
+HIST-00741,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-15,Sun,1,16,60,400,confirmed
+HIST-00742,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-15,Sun,1,17,60,400,confirmed
+HIST-00743,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-15,Sun,1,18,60,400,cancelled
+HIST-00744,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-15,Sun,1,18,60,400,cancelled
+HIST-00745,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-15,Sun,1,19,60,400,confirmed
+HIST-00746,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-15,Sun,1,19,60,400,confirmed
+HIST-00747,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-15,Sun,1,19,60,400,confirmed
+HIST-00748,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-15,Sun,1,20,60,400,confirmed
+HIST-00749,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-15,Sun,1,20,60,400,pending
+HIST-00750,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-15,Sun,1,20,60,400,confirmed
+HIST-00751,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-16,Mon,0,6,60,500,confirmed
+HIST-00752,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-16,Mon,0,7,60,500,confirmed
+HIST-00753,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-16,Mon,0,9,60,500,confirmed
+HIST-00754,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-16,Mon,0,11,60,500,confirmed
+HIST-00755,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-16,Mon,0,15,60,500,confirmed
+HIST-00756,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-16,Mon,0,16,60,500,confirmed
+HIST-00757,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-16,Mon,0,18,60,500,confirmed
+HIST-00758,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-16,Mon,0,18,60,500,confirmed
+HIST-00759,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-16,Mon,0,19,60,500,rejected
+HIST-00760,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-16,Mon,0,19,60,500,confirmed
+HIST-00761,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-16,Mon,0,19,60,500,confirmed
+HIST-00762,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-16,Mon,0,20,60,500,confirmed
+HIST-00763,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-16,Mon,0,20,60,500,confirmed
+HIST-00764,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-16,Mon,0,20,60,500,confirmed
+HIST-00765,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-16,Mon,0,6,60,200,pending
+HIST-00766,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-16,Mon,0,6,60,200,confirmed
+HIST-00767,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-16,Mon,0,7,60,200,pending
+HIST-00768,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-16,Mon,0,7,60,200,confirmed
+HIST-00769,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-16,Mon,0,8,60,200,confirmed
+HIST-00770,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-16,Mon,0,10,60,200,cancelled
+HIST-00771,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-16,Mon,0,10,60,200,confirmed
+HIST-00772,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-16,Mon,0,12,60,200,confirmed
+HIST-00773,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-16,Mon,0,14,60,200,confirmed
+HIST-00774,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-16,Mon,0,17,60,200,confirmed
+HIST-00775,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-16,Mon,0,18,60,200,confirmed
+HIST-00776,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-16,Mon,0,18,60,200,rejected
+HIST-00777,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-16,Mon,0,19,60,200,pending
+HIST-00778,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-16,Mon,0,19,60,200,pending
+HIST-00779,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-16,Mon,0,20,60,200,confirmed
+HIST-00780,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-16,Mon,0,20,60,200,confirmed
+HIST-00781,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-16,Mon,0,20,60,200,confirmed
+HIST-00782,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-16,Mon,0,21,60,200,confirmed
+HIST-00783,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-16,Mon,0,6,60,800,confirmed
+HIST-00784,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-16,Mon,0,7,60,800,confirmed
+HIST-00785,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-16,Mon,0,8,60,800,confirmed
+HIST-00786,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-16,Mon,0,8,60,800,confirmed
+HIST-00787,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-16,Mon,0,10,60,800,confirmed
+HIST-00788,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-16,Mon,0,16,60,800,confirmed
+HIST-00789,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-16,Mon,0,16,60,800,confirmed
+HIST-00790,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-16,Mon,0,16,60,800,confirmed
+HIST-00791,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-16,Mon,0,17,60,800,confirmed
+HIST-00792,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-16,Mon,0,19,60,800,pending
+HIST-00793,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-16,Mon,0,21,60,800,confirmed
+HIST-00794,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-16,Mon,0,6,90,600,pending
+HIST-00795,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-16,Mon,0,8,90,600,confirmed
+HIST-00796,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-16,Mon,0,16,90,600,confirmed
+HIST-00797,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-16,Mon,0,7,60,400,confirmed
+HIST-00798,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-16,Mon,0,7,60,400,confirmed
+HIST-00799,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-16,Mon,0,11,60,400,confirmed
+HIST-00800,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-16,Mon,0,11,60,400,confirmed
+HIST-00801,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-16,Mon,0,14,60,400,confirmed
+HIST-00802,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-16,Mon,0,16,60,400,confirmed
+HIST-00803,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-16,Mon,0,17,60,400,cancelled
+HIST-00804,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-16,Mon,0,18,60,400,confirmed
+HIST-00805,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-16,Mon,0,19,60,400,confirmed
+HIST-00806,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-16,Mon,0,19,60,400,confirmed
+HIST-00807,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-17,Tue,0,8,60,500,confirmed
+HIST-00808,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-17,Tue,0,8,60,500,confirmed
+HIST-00809,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-17,Tue,0,9,60,500,confirmed
+HIST-00810,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-17,Tue,0,10,60,500,confirmed
+HIST-00811,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-17,Tue,0,11,60,500,confirmed
+HIST-00812,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-17,Tue,0,12,60,500,confirmed
+HIST-00813,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-17,Tue,0,17,60,500,confirmed
+HIST-00814,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-17,Tue,0,17,60,500,confirmed
+HIST-00815,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-17,Tue,0,17,60,500,confirmed
+HIST-00816,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-17,Tue,0,19,60,500,confirmed
+HIST-00817,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-17,Tue,0,20,60,500,confirmed
+HIST-00818,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-17,Tue,0,6,60,200,cancelled
+HIST-00819,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-17,Tue,0,7,60,200,pending
+HIST-00820,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-17,Tue,0,7,60,200,confirmed
+HIST-00821,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-17,Tue,0,8,60,200,confirmed
+HIST-00822,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-17,Tue,0,9,60,200,confirmed
+HIST-00823,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-17,Tue,0,10,60,200,pending
+HIST-00824,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-17,Tue,0,10,60,200,confirmed
+HIST-00825,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-17,Tue,0,11,60,200,confirmed
+HIST-00826,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-17,Tue,0,13,60,200,confirmed
+HIST-00827,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-17,Tue,0,13,60,200,confirmed
+HIST-00828,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-17,Tue,0,15,60,200,confirmed
+HIST-00829,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-17,Tue,0,17,60,200,confirmed
+HIST-00830,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-17,Tue,0,17,60,200,confirmed
+HIST-00831,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-17,Tue,0,18,60,200,confirmed
+HIST-00832,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-17,Tue,0,18,60,200,confirmed
+HIST-00833,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-17,Tue,0,18,60,200,confirmed
+HIST-00834,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-17,Tue,0,19,60,200,rejected
+HIST-00835,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-17,Tue,0,19,60,200,confirmed
+HIST-00836,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-17,Tue,0,6,60,800,confirmed
+HIST-00837,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-17,Tue,0,6,60,800,cancelled
+HIST-00838,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-17,Tue,0,13,60,800,confirmed
+HIST-00839,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-17,Tue,0,18,60,800,confirmed
+HIST-00840,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-17,Tue,0,19,60,800,confirmed
+HIST-00841,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-17,Tue,0,19,60,800,confirmed
+HIST-00842,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-17,Tue,0,20,60,800,confirmed
+HIST-00843,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-17,Tue,0,6,90,600,confirmed
+HIST-00844,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-17,Tue,0,6,90,600,pending
+HIST-00845,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-17,Tue,0,7,90,600,confirmed
+HIST-00846,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-17,Tue,0,8,90,600,confirmed
+HIST-00847,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-17,Tue,0,8,90,600,confirmed
+HIST-00848,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-17,Tue,0,9,90,600,confirmed
+HIST-00849,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-17,Tue,0,16,90,600,confirmed
+HIST-00850,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-17,Tue,0,17,90,600,rejected
+HIST-00851,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-17,Tue,0,6,60,400,confirmed
+HIST-00852,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-17,Tue,0,7,60,400,confirmed
+HIST-00853,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-17,Tue,0,7,60,400,confirmed
+HIST-00854,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-17,Tue,0,8,60,400,confirmed
+HIST-00855,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-17,Tue,0,9,60,400,confirmed
+HIST-00856,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-17,Tue,0,11,60,400,confirmed
+HIST-00857,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-17,Tue,0,16,60,400,confirmed
+HIST-00858,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-17,Tue,0,16,60,400,confirmed
+HIST-00859,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-17,Tue,0,17,60,400,confirmed
+HIST-00860,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-17,Tue,0,17,60,400,confirmed
+HIST-00861,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-17,Tue,0,18,60,400,confirmed
+HIST-00862,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-17,Tue,0,19,60,400,pending
+HIST-00863,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-17,Tue,0,19,60,400,confirmed
+HIST-00864,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-17,Tue,0,19,60,400,confirmed
+HIST-00865,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-17,Tue,0,20,60,400,confirmed
+HIST-00866,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-18,Wed,0,6,60,500,confirmed
+HIST-00867,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-18,Wed,0,6,60,500,cancelled
+HIST-00868,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-18,Wed,0,7,60,500,confirmed
+HIST-00869,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-18,Wed,0,8,60,500,confirmed
+HIST-00870,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-18,Wed,0,8,60,500,rejected
+HIST-00871,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-18,Wed,0,9,60,500,confirmed
+HIST-00872,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-18,Wed,0,10,60,500,confirmed
+HIST-00873,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-18,Wed,0,16,60,500,confirmed
+HIST-00874,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-18,Wed,0,17,60,500,confirmed
+HIST-00875,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-18,Wed,0,17,60,500,pending
+HIST-00876,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-18,Wed,0,19,60,500,confirmed
+HIST-00877,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-18,Wed,0,19,60,500,confirmed
+HIST-00878,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-18,Wed,0,20,60,500,confirmed
+HIST-00879,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-18,Wed,0,6,60,200,confirmed
+HIST-00880,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-18,Wed,0,7,60,200,pending
+HIST-00881,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-18,Wed,0,7,60,200,confirmed
+HIST-00882,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-18,Wed,0,8,60,200,confirmed
+HIST-00883,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-18,Wed,0,9,60,200,confirmed
+HIST-00884,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-18,Wed,0,10,60,200,confirmed
+HIST-00885,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-18,Wed,0,16,60,200,confirmed
+HIST-00886,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-18,Wed,0,17,60,200,confirmed
+HIST-00887,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-18,Wed,0,17,60,200,confirmed
+HIST-00888,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-18,Wed,0,18,60,200,confirmed
+HIST-00889,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-18,Wed,0,18,60,200,confirmed
+HIST-00890,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-18,Wed,0,18,60,200,confirmed
+HIST-00891,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-18,Wed,0,21,60,200,confirmed
+HIST-00892,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-18,Wed,0,6,60,800,confirmed
+HIST-00893,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-18,Wed,0,7,60,800,confirmed
+HIST-00894,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-18,Wed,0,7,60,800,confirmed
+HIST-00895,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-18,Wed,0,7,60,800,rejected
+HIST-00896,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-18,Wed,0,10,60,800,pending
+HIST-00897,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-18,Wed,0,10,60,800,cancelled
+HIST-00898,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-18,Wed,0,14,60,800,cancelled
+HIST-00899,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-18,Wed,0,19,60,800,confirmed
+HIST-00900,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-18,Wed,0,20,60,800,confirmed
+HIST-00901,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-18,Wed,0,6,90,600,confirmed
+HIST-00902,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-18,Wed,0,7,90,600,confirmed
+HIST-00903,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-18,Wed,0,8,90,600,cancelled
+HIST-00904,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-18,Wed,0,15,90,600,confirmed
+HIST-00905,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-18,Wed,0,6,60,400,confirmed
+HIST-00906,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-18,Wed,0,7,60,400,confirmed
+HIST-00907,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-18,Wed,0,8,60,400,confirmed
+HIST-00908,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-18,Wed,0,9,60,400,confirmed
+HIST-00909,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-18,Wed,0,10,60,400,confirmed
+HIST-00910,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-18,Wed,0,16,60,400,confirmed
+HIST-00911,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-18,Wed,0,16,60,400,confirmed
+HIST-00912,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-18,Wed,0,17,60,400,confirmed
+HIST-00913,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-18,Wed,0,18,60,400,confirmed
+HIST-00914,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-18,Wed,0,19,60,400,confirmed
+HIST-00915,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-18,Wed,0,20,60,400,confirmed
+HIST-00916,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-19,Thu,0,7,60,500,confirmed
+HIST-00917,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-19,Thu,0,8,60,500,confirmed
+HIST-00918,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-19,Thu,0,8,60,500,cancelled
+HIST-00919,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-19,Thu,0,9,60,500,pending
+HIST-00920,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-19,Thu,0,9,60,500,rejected
+HIST-00921,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-19,Thu,0,11,60,500,confirmed
+HIST-00922,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-19,Thu,0,16,60,500,confirmed
+HIST-00923,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-19,Thu,0,16,60,500,confirmed
+HIST-00924,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-19,Thu,0,17,60,500,confirmed
+HIST-00925,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-19,Thu,0,17,60,500,confirmed
+HIST-00926,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-19,Thu,0,18,60,500,rejected
+HIST-00927,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-19,Thu,0,19,60,500,confirmed
+HIST-00928,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-19,Thu,0,19,60,500,confirmed
+HIST-00929,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-19,Thu,0,19,60,500,cancelled
+HIST-00930,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-19,Thu,0,20,60,500,confirmed
+HIST-00931,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-19,Thu,0,20,60,500,confirmed
+HIST-00932,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-19,Thu,0,6,60,200,confirmed
+HIST-00933,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-19,Thu,0,7,60,200,pending
+HIST-00934,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-19,Thu,0,7,60,200,confirmed
+HIST-00935,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-19,Thu,0,7,60,200,confirmed
+HIST-00936,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-19,Thu,0,8,60,200,confirmed
+HIST-00937,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-19,Thu,0,8,60,200,confirmed
+HIST-00938,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-19,Thu,0,11,60,200,confirmed
+HIST-00939,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-19,Thu,0,14,60,200,confirmed
+HIST-00940,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-19,Thu,0,15,60,200,cancelled
+HIST-00941,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-19,Thu,0,16,60,200,confirmed
+HIST-00942,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-19,Thu,0,17,60,200,confirmed
+HIST-00943,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-19,Thu,0,17,60,200,confirmed
+HIST-00944,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-19,Thu,0,18,60,200,confirmed
+HIST-00945,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-19,Thu,0,18,60,200,confirmed
+HIST-00946,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-19,Thu,0,18,60,200,confirmed
+HIST-00947,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-19,Thu,0,20,60,200,pending
+HIST-00948,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-19,Thu,0,20,60,200,confirmed
+HIST-00949,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-19,Thu,0,21,60,200,confirmed
+HIST-00950,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-19,Thu,0,21,60,200,confirmed
+HIST-00951,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-19,Thu,0,6,60,800,confirmed
+HIST-00952,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-19,Thu,0,6,60,800,confirmed
+HIST-00953,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-19,Thu,0,7,60,800,confirmed
+HIST-00954,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-19,Thu,0,8,60,800,confirmed
+HIST-00955,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-19,Thu,0,11,60,800,confirmed
+HIST-00956,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-19,Thu,0,15,60,800,confirmed
+HIST-00957,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-19,Thu,0,18,60,800,cancelled
+HIST-00958,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-19,Thu,0,18,60,800,confirmed
+HIST-00959,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-19,Thu,0,19,60,800,pending
+HIST-00960,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-19,Thu,0,19,60,800,pending
+HIST-00961,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-19,Thu,0,20,60,800,confirmed
+HIST-00962,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-19,Thu,0,20,60,800,confirmed
+HIST-00963,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-19,Thu,0,21,60,800,confirmed
+HIST-00964,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-19,Thu,0,6,90,600,confirmed
+HIST-00965,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-19,Thu,0,7,90,600,confirmed
+HIST-00966,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-19,Thu,0,7,90,600,confirmed
+HIST-00967,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-19,Thu,0,9,90,600,confirmed
+HIST-00968,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-19,Thu,0,10,90,600,confirmed
+HIST-00969,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-19,Thu,0,16,90,600,cancelled
+HIST-00970,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-19,Thu,0,17,90,600,confirmed
+HIST-00971,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-19,Thu,0,17,90,600,confirmed
+HIST-00972,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-19,Thu,0,6,60,400,confirmed
+HIST-00973,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-19,Thu,0,6,60,400,confirmed
+HIST-00974,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-19,Thu,0,7,60,400,confirmed
+HIST-00975,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-19,Thu,0,11,60,400,confirmed
+HIST-00976,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-19,Thu,0,13,60,400,confirmed
+HIST-00977,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-19,Thu,0,16,60,400,confirmed
+HIST-00978,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-19,Thu,0,17,60,400,confirmed
+HIST-00979,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-19,Thu,0,18,60,400,confirmed
+HIST-00980,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-19,Thu,0,19,60,400,confirmed
+HIST-00981,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-19,Thu,0,20,60,400,cancelled
+HIST-00982,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-19,Thu,0,20,60,400,rejected
+HIST-00983,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-19,Thu,0,20,60,400,confirmed
+HIST-00984,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-20,Fri,0,6,60,500,confirmed
+HIST-00985,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-20,Fri,0,7,60,500,confirmed
+HIST-00986,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-20,Fri,0,7,60,500,confirmed
+HIST-00987,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-20,Fri,0,8,60,500,confirmed
+HIST-00988,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-20,Fri,0,8,60,500,confirmed
+HIST-00989,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-20,Fri,0,9,60,500,confirmed
+HIST-00990,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-20,Fri,0,9,60,500,confirmed
+HIST-00991,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-20,Fri,0,10,60,500,confirmed
+HIST-00992,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-20,Fri,0,18,60,500,pending
+HIST-00993,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-20,Fri,0,18,60,500,confirmed
+HIST-00994,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-20,Fri,0,18,60,500,pending
+HIST-00995,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-20,Fri,0,19,60,500,confirmed
+HIST-00996,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-20,Fri,0,20,60,500,confirmed
+HIST-00997,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-20,Fri,0,20,60,500,confirmed
+HIST-00998,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-20,Fri,0,6,60,200,confirmed
+HIST-00999,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-20,Fri,0,6,60,200,confirmed
+HIST-01000,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-20,Fri,0,8,60,200,cancelled
+HIST-01001,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-20,Fri,0,10,60,200,confirmed
+HIST-01002,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-20,Fri,0,10,60,200,confirmed
+HIST-01003,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-20,Fri,0,12,60,200,confirmed
+HIST-01004,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-20,Fri,0,13,60,200,confirmed
+HIST-01005,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-20,Fri,0,14,60,200,confirmed
+HIST-01006,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-20,Fri,0,16,60,200,confirmed
+HIST-01007,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-20,Fri,0,16,60,200,confirmed
+HIST-01008,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-20,Fri,0,16,60,200,confirmed
+HIST-01009,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-20,Fri,0,17,60,200,confirmed
+HIST-01010,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-20,Fri,0,17,60,200,confirmed
+HIST-01011,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-20,Fri,0,18,60,200,confirmed
+HIST-01012,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-20,Fri,0,18,60,200,confirmed
+HIST-01013,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-20,Fri,0,19,60,200,confirmed
+HIST-01014,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-20,Fri,0,19,60,200,confirmed
+HIST-01015,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-20,Fri,0,20,60,200,rejected
+HIST-01016,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-20,Fri,0,20,60,200,confirmed
+HIST-01017,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-20,Fri,0,20,60,200,rejected
+HIST-01018,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-20,Fri,0,21,60,200,confirmed
+HIST-01019,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-20,Fri,0,21,60,200,confirmed
+HIST-01020,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-20,Fri,0,6,60,800,confirmed
+HIST-01021,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-20,Fri,0,8,60,800,confirmed
+HIST-01022,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-20,Fri,0,9,60,800,confirmed
+HIST-01023,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-20,Fri,0,11,60,800,confirmed
+HIST-01024,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-20,Fri,0,12,60,800,confirmed
+HIST-01025,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-20,Fri,0,14,60,800,confirmed
+HIST-01026,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-20,Fri,0,16,60,800,pending
+HIST-01027,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-20,Fri,0,17,60,800,rejected
+HIST-01028,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-20,Fri,0,18,60,800,confirmed
+HIST-01029,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-20,Fri,0,18,60,800,confirmed
+HIST-01030,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-20,Fri,0,20,60,800,confirmed
+HIST-01031,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-20,Fri,0,20,60,800,confirmed
+HIST-01032,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-20,Fri,0,21,60,800,confirmed
+HIST-01033,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-20,Fri,0,6,90,600,confirmed
+HIST-01034,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-20,Fri,0,8,90,600,confirmed
+HIST-01035,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-20,Fri,0,9,90,600,confirmed
+HIST-01036,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-20,Fri,0,16,90,600,rejected
+HIST-01037,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-20,Fri,0,17,90,600,confirmed
+HIST-01038,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-20,Fri,0,6,60,400,confirmed
+HIST-01039,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-20,Fri,0,11,60,400,confirmed
+HIST-01040,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-20,Fri,0,11,60,400,confirmed
+HIST-01041,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-20,Fri,0,16,60,400,confirmed
+HIST-01042,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-20,Fri,0,16,60,400,confirmed
+HIST-01043,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-20,Fri,0,17,60,400,confirmed
+HIST-01044,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-20,Fri,0,17,60,400,rejected
+HIST-01045,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-20,Fri,0,18,60,400,rejected
+HIST-01046,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-20,Fri,0,19,60,400,confirmed
+HIST-01047,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-20,Fri,0,19,60,400,confirmed
+HIST-01048,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-20,Fri,0,20,60,400,confirmed
+HIST-01049,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-20,Fri,0,20,60,400,confirmed
+HIST-01050,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-21,Sat,1,7,60,500,confirmed
+HIST-01051,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-21,Sat,1,8,60,500,rejected
+HIST-01052,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-21,Sat,1,8,60,500,confirmed
+HIST-01053,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-21,Sat,1,10,60,500,confirmed
+HIST-01054,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-21,Sat,1,13,60,500,pending
+HIST-01055,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-21,Sat,1,16,60,500,confirmed
+HIST-01056,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-21,Sat,1,16,60,500,confirmed
+HIST-01057,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-21,Sat,1,17,60,500,confirmed
+HIST-01058,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-21,Sat,1,18,60,500,confirmed
+HIST-01059,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-21,Sat,1,19,60,500,confirmed
+HIST-01060,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-21,Sat,1,19,60,500,confirmed
+HIST-01061,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-21,Sat,1,19,60,500,confirmed
+HIST-01062,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-21,Sat,1,20,60,500,confirmed
+HIST-01063,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,6,60,200,confirmed
+HIST-01064,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,6,60,200,confirmed
+HIST-01065,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,7,60,200,confirmed
+HIST-01066,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,7,60,200,confirmed
+HIST-01067,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,8,60,200,confirmed
+HIST-01068,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,8,60,200,confirmed
+HIST-01069,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,8,60,200,confirmed
+HIST-01070,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,9,60,200,pending
+HIST-01071,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,10,60,200,confirmed
+HIST-01072,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,11,60,200,confirmed
+HIST-01073,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,12,60,200,confirmed
+HIST-01074,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,12,60,200,pending
+HIST-01075,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,14,60,200,confirmed
+HIST-01076,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,16,60,200,confirmed
+HIST-01077,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,16,60,200,confirmed
+HIST-01078,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,17,60,200,confirmed
+HIST-01079,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,17,60,200,confirmed
+HIST-01080,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,17,60,200,confirmed
+HIST-01081,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,18,60,200,confirmed
+HIST-01082,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,18,60,200,confirmed
+HIST-01083,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,18,60,200,confirmed
+HIST-01084,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,18,60,200,confirmed
+HIST-01085,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,19,60,200,rejected
+HIST-01086,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,19,60,200,confirmed
+HIST-01087,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,20,60,200,confirmed
+HIST-01088,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,20,60,200,confirmed
+HIST-01089,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,20,60,200,confirmed
+HIST-01090,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-21,Sat,1,21,60,200,confirmed
+HIST-01091,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-21,Sat,1,6,60,800,confirmed
+HIST-01092,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-21,Sat,1,7,60,800,confirmed
+HIST-01093,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-21,Sat,1,8,60,800,confirmed
+HIST-01094,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-21,Sat,1,8,60,800,confirmed
+HIST-01095,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-21,Sat,1,9,60,800,confirmed
+HIST-01096,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-21,Sat,1,9,60,800,confirmed
+HIST-01097,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-21,Sat,1,10,60,800,confirmed
+HIST-01098,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-21,Sat,1,12,60,800,confirmed
+HIST-01099,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-21,Sat,1,17,60,800,confirmed
+HIST-01100,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-21,Sat,1,18,60,800,confirmed
+HIST-01101,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-21,Sat,1,18,60,800,pending
+HIST-01102,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-21,Sat,1,19,60,800,confirmed
+HIST-01103,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-21,Sat,1,19,60,800,rejected
+HIST-01104,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-21,Sat,1,6,90,600,confirmed
+HIST-01105,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-21,Sat,1,7,90,600,confirmed
+HIST-01106,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-21,Sat,1,7,90,600,cancelled
+HIST-01107,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-21,Sat,1,7,90,600,confirmed
+HIST-01108,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-21,Sat,1,8,90,600,confirmed
+HIST-01109,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-21,Sat,1,8,90,600,cancelled
+HIST-01110,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-21,Sat,1,9,90,600,confirmed
+HIST-01111,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-21,Sat,1,10,90,600,confirmed
+HIST-01112,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-21,Sat,1,11,90,600,pending
+HIST-01113,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-21,Sat,1,14,90,600,confirmed
+HIST-01114,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-21,Sat,1,15,90,600,confirmed
+HIST-01115,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-21,Sat,1,16,90,600,confirmed
+HIST-01116,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-21,Sat,1,17,90,600,confirmed
+HIST-01117,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-21,Sat,1,17,90,600,confirmed
+HIST-01118,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-21,Sat,1,6,60,400,confirmed
+HIST-01119,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-21,Sat,1,6,60,400,confirmed
+HIST-01120,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-21,Sat,1,6,60,400,confirmed
+HIST-01121,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-21,Sat,1,7,60,400,confirmed
+HIST-01122,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-21,Sat,1,7,60,400,confirmed
+HIST-01123,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-21,Sat,1,8,60,400,confirmed
+HIST-01124,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-21,Sat,1,8,60,400,confirmed
+HIST-01125,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-21,Sat,1,10,60,400,confirmed
+HIST-01126,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-21,Sat,1,11,60,400,confirmed
+HIST-01127,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-21,Sat,1,11,60,400,confirmed
+HIST-01128,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-21,Sat,1,15,60,400,confirmed
+HIST-01129,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-21,Sat,1,16,60,400,confirmed
+HIST-01130,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-21,Sat,1,17,60,400,confirmed
+HIST-01131,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-21,Sat,1,17,60,400,pending
+HIST-01132,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-21,Sat,1,18,60,400,confirmed
+HIST-01133,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-21,Sat,1,18,60,400,confirmed
+HIST-01134,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-21,Sat,1,19,60,400,confirmed
+HIST-01135,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-21,Sat,1,20,60,400,confirmed
+HIST-01136,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-21,Sat,1,20,60,400,confirmed
+HIST-01137,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-21,Sat,1,20,60,400,confirmed
+HIST-01138,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-22,Sun,1,6,60,500,confirmed
+HIST-01139,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-22,Sun,1,6,60,500,confirmed
+HIST-01140,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-22,Sun,1,7,60,500,confirmed
+HIST-01141,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-22,Sun,1,8,60,500,rejected
+HIST-01142,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-22,Sun,1,11,60,500,confirmed
+HIST-01143,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-22,Sun,1,12,60,500,confirmed
+HIST-01144,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-22,Sun,1,15,60,500,confirmed
+HIST-01145,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-22,Sun,1,16,60,500,confirmed
+HIST-01146,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-22,Sun,1,18,60,500,confirmed
+HIST-01147,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-22,Sun,1,18,60,500,confirmed
+HIST-01148,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-22,Sun,1,18,60,500,confirmed
+HIST-01149,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-22,Sun,1,19,60,500,confirmed
+HIST-01150,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-22,Sun,1,19,60,500,confirmed
+HIST-01151,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-22,Sun,1,19,60,500,cancelled
+HIST-01152,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-22,Sun,1,20,60,500,rejected
+HIST-01153,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-22,Sun,1,20,60,500,confirmed
+HIST-01154,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-22,Sun,1,6,60,200,confirmed
+HIST-01155,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-22,Sun,1,6,60,200,confirmed
+HIST-01156,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-22,Sun,1,6,60,200,confirmed
+HIST-01157,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-22,Sun,1,7,60,200,confirmed
+HIST-01158,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-22,Sun,1,7,60,200,pending
+HIST-01159,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-22,Sun,1,8,60,200,confirmed
+HIST-01160,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-22,Sun,1,8,60,200,confirmed
+HIST-01161,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-22,Sun,1,10,60,200,confirmed
+HIST-01162,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-22,Sun,1,11,60,200,confirmed
+HIST-01163,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-22,Sun,1,11,60,200,confirmed
+HIST-01164,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-22,Sun,1,12,60,200,confirmed
+HIST-01165,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-22,Sun,1,16,60,200,confirmed
+HIST-01166,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-22,Sun,1,17,60,200,confirmed
+HIST-01167,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-22,Sun,1,18,60,200,confirmed
+HIST-01168,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-22,Sun,1,18,60,200,rejected
+HIST-01169,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-22,Sun,1,18,60,200,rejected
+HIST-01170,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-22,Sun,1,18,60,200,confirmed
+HIST-01171,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-22,Sun,1,19,60,200,confirmed
+HIST-01172,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-22,Sun,1,19,60,200,confirmed
+HIST-01173,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-22,Sun,1,19,60,200,rejected
+HIST-01174,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-22,Sun,1,20,60,200,confirmed
+HIST-01175,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-22,Sun,1,20,60,200,confirmed
+HIST-01176,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-22,Sun,1,20,60,200,confirmed
+HIST-01177,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-22,Sun,1,6,60,800,confirmed
+HIST-01178,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-22,Sun,1,7,60,800,confirmed
+HIST-01179,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-22,Sun,1,8,60,800,confirmed
+HIST-01180,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-22,Sun,1,9,60,800,confirmed
+HIST-01181,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-22,Sun,1,10,60,800,pending
+HIST-01182,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-22,Sun,1,11,60,800,pending
+HIST-01183,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-22,Sun,1,12,60,800,confirmed
+HIST-01184,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-22,Sun,1,12,60,800,confirmed
+HIST-01185,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-22,Sun,1,15,60,800,confirmed
+HIST-01186,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-22,Sun,1,16,60,800,rejected
+HIST-01187,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-22,Sun,1,17,60,800,confirmed
+HIST-01188,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-22,Sun,1,18,60,800,confirmed
+HIST-01189,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-22,Sun,1,18,60,800,confirmed
+HIST-01190,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-22,Sun,1,19,60,800,confirmed
+HIST-01191,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-22,Sun,1,19,60,800,confirmed
+HIST-01192,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-22,Sun,1,19,60,800,confirmed
+HIST-01193,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-22,Sun,1,20,60,800,confirmed
+HIST-01194,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-22,Sun,1,20,60,800,confirmed
+HIST-01195,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-22,Sun,1,21,60,800,confirmed
+HIST-01196,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-22,Sun,1,7,90,600,cancelled
+HIST-01197,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-22,Sun,1,8,90,600,confirmed
+HIST-01198,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-22,Sun,1,9,90,600,confirmed
+HIST-01199,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-22,Sun,1,9,90,600,confirmed
+HIST-01200,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-22,Sun,1,11,90,600,confirmed
+HIST-01201,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-22,Sun,1,13,90,600,confirmed
+HIST-01202,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-22,Sun,1,15,90,600,confirmed
+HIST-01203,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-22,Sun,1,17,90,600,confirmed
+HIST-01204,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-22,Sun,1,6,60,400,rejected
+HIST-01205,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-22,Sun,1,7,60,400,confirmed
+HIST-01206,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-22,Sun,1,9,60,400,confirmed
+HIST-01207,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-22,Sun,1,10,60,400,confirmed
+HIST-01208,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-22,Sun,1,10,60,400,confirmed
+HIST-01209,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-22,Sun,1,11,60,400,confirmed
+HIST-01210,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-22,Sun,1,14,60,400,confirmed
+HIST-01211,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-22,Sun,1,15,60,400,confirmed
+HIST-01212,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-22,Sun,1,16,60,400,cancelled
+HIST-01213,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-22,Sun,1,16,60,400,confirmed
+HIST-01214,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-22,Sun,1,18,60,400,confirmed
+HIST-01215,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-22,Sun,1,18,60,400,confirmed
+HIST-01216,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-22,Sun,1,19,60,400,pending
+HIST-01217,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-22,Sun,1,19,60,400,confirmed
+HIST-01218,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-22,Sun,1,20,60,400,cancelled
+HIST-01219,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-22,Sun,1,20,60,400,confirmed
+HIST-01220,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-23,Mon,0,7,60,500,confirmed
+HIST-01221,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-23,Mon,0,8,60,500,rejected
+HIST-01222,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-23,Mon,0,9,60,500,confirmed
+HIST-01223,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-23,Mon,0,10,60,500,confirmed
+HIST-01224,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-23,Mon,0,10,60,500,confirmed
+HIST-01225,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-23,Mon,0,14,60,500,confirmed
+HIST-01226,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-23,Mon,0,16,60,500,confirmed
+HIST-01227,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-23,Mon,0,17,60,500,confirmed
+HIST-01228,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-23,Mon,0,17,60,500,confirmed
+HIST-01229,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-23,Mon,0,18,60,500,confirmed
+HIST-01230,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-23,Mon,0,19,60,500,confirmed
+HIST-01231,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-23,Mon,0,20,60,500,confirmed
+HIST-01232,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-23,Mon,0,6,60,200,confirmed
+HIST-01233,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-23,Mon,0,6,60,200,confirmed
+HIST-01234,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-23,Mon,0,6,60,200,confirmed
+HIST-01235,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-23,Mon,0,7,60,200,confirmed
+HIST-01236,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-23,Mon,0,7,60,200,confirmed
+HIST-01237,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-23,Mon,0,8,60,200,rejected
+HIST-01238,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-23,Mon,0,10,60,200,confirmed
+HIST-01239,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-23,Mon,0,11,60,200,confirmed
+HIST-01240,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-23,Mon,0,11,60,200,confirmed
+HIST-01241,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-23,Mon,0,12,60,200,pending
+HIST-01242,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-23,Mon,0,12,60,200,confirmed
+HIST-01243,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-23,Mon,0,13,60,200,confirmed
+HIST-01244,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-23,Mon,0,13,60,200,confirmed
+HIST-01245,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-23,Mon,0,17,60,200,confirmed
+HIST-01246,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-23,Mon,0,17,60,200,confirmed
+HIST-01247,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-23,Mon,0,18,60,200,confirmed
+HIST-01248,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-23,Mon,0,18,60,200,confirmed
+HIST-01249,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-23,Mon,0,18,60,200,confirmed
+HIST-01250,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-23,Mon,0,18,60,200,confirmed
+HIST-01251,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-23,Mon,0,19,60,200,confirmed
+HIST-01252,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-23,Mon,0,20,60,200,confirmed
+HIST-01253,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-23,Mon,0,21,60,200,confirmed
+HIST-01254,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-23,Mon,0,21,60,200,confirmed
+HIST-01255,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-23,Mon,0,7,60,800,confirmed
+HIST-01256,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-23,Mon,0,8,60,800,cancelled
+HIST-01257,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-23,Mon,0,11,60,800,confirmed
+HIST-01258,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-23,Mon,0,16,60,800,confirmed
+HIST-01259,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-23,Mon,0,17,60,800,pending
+HIST-01260,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-23,Mon,0,17,60,800,confirmed
+HIST-01261,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-23,Mon,0,18,60,800,confirmed
+HIST-01262,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-23,Mon,0,18,60,800,confirmed
+HIST-01263,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-23,Mon,0,19,60,800,rejected
+HIST-01264,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-23,Mon,0,20,60,800,confirmed
+HIST-01265,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-23,Mon,0,6,90,600,confirmed
+HIST-01266,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-23,Mon,0,7,90,600,confirmed
+HIST-01267,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-23,Mon,0,8,90,600,rejected
+HIST-01268,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-23,Mon,0,8,90,600,confirmed
+HIST-01269,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-23,Mon,0,9,90,600,confirmed
+HIST-01270,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-23,Mon,0,12,90,600,confirmed
+HIST-01271,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-23,Mon,0,15,90,600,confirmed
+HIST-01272,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-23,Mon,0,6,60,400,cancelled
+HIST-01273,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-23,Mon,0,7,60,400,confirmed
+HIST-01274,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-23,Mon,0,7,60,400,cancelled
+HIST-01275,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-23,Mon,0,9,60,400,confirmed
+HIST-01276,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-23,Mon,0,11,60,400,confirmed
+HIST-01277,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-23,Mon,0,12,60,400,confirmed
+HIST-01278,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-23,Mon,0,16,60,400,confirmed
+HIST-01279,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-23,Mon,0,17,60,400,confirmed
+HIST-01280,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-23,Mon,0,17,60,400,confirmed
+HIST-01281,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-23,Mon,0,18,60,400,confirmed
+HIST-01282,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-23,Mon,0,19,60,400,confirmed
+HIST-01283,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-24,Tue,0,6,60,500,confirmed
+HIST-01284,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-24,Tue,0,7,60,500,confirmed
+HIST-01285,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-24,Tue,0,8,60,500,pending
+HIST-01286,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-24,Tue,0,10,60,500,confirmed
+HIST-01287,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-24,Tue,0,12,60,500,cancelled
+HIST-01288,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-24,Tue,0,16,60,500,confirmed
+HIST-01289,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-24,Tue,0,17,60,500,confirmed
+HIST-01290,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-24,Tue,0,18,60,500,confirmed
+HIST-01291,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-24,Tue,0,18,60,500,cancelled
+HIST-01292,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-24,Tue,0,18,60,500,confirmed
+HIST-01293,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-24,Tue,0,19,60,500,confirmed
+HIST-01294,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-24,Tue,0,20,60,500,confirmed
+HIST-01295,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-24,Tue,0,20,60,500,confirmed
+HIST-01296,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-24,Tue,0,6,60,200,confirmed
+HIST-01297,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-24,Tue,0,6,60,200,confirmed
+HIST-01298,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-24,Tue,0,6,60,200,confirmed
+HIST-01299,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-24,Tue,0,7,60,200,cancelled
+HIST-01300,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-24,Tue,0,7,60,200,confirmed
+HIST-01301,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-24,Tue,0,7,60,200,confirmed
+HIST-01302,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-24,Tue,0,8,60,200,confirmed
+HIST-01303,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-24,Tue,0,8,60,200,rejected
+HIST-01304,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-24,Tue,0,8,60,200,confirmed
+HIST-01305,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-24,Tue,0,10,60,200,cancelled
+HIST-01306,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-24,Tue,0,13,60,200,confirmed
+HIST-01307,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-24,Tue,0,13,60,200,confirmed
+HIST-01308,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-24,Tue,0,14,60,200,confirmed
+HIST-01309,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-24,Tue,0,15,60,200,confirmed
+HIST-01310,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-24,Tue,0,16,60,200,confirmed
+HIST-01311,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-24,Tue,0,17,60,200,confirmed
+HIST-01312,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-24,Tue,0,18,60,200,confirmed
+HIST-01313,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-24,Tue,0,18,60,200,confirmed
+HIST-01314,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-24,Tue,0,19,60,200,rejected
+HIST-01315,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-24,Tue,0,20,60,200,confirmed
+HIST-01316,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-24,Tue,0,20,60,200,confirmed
+HIST-01317,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-24,Tue,0,21,60,200,rejected
+HIST-01318,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-24,Tue,0,6,60,800,cancelled
+HIST-01319,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-24,Tue,0,8,60,800,confirmed
+HIST-01320,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-24,Tue,0,8,60,800,confirmed
+HIST-01321,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-24,Tue,0,9,60,800,confirmed
+HIST-01322,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-24,Tue,0,10,60,800,confirmed
+HIST-01323,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-24,Tue,0,15,60,800,confirmed
+HIST-01324,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-24,Tue,0,17,60,800,confirmed
+HIST-01325,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-24,Tue,0,18,60,800,confirmed
+HIST-01326,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-24,Tue,0,19,60,800,confirmed
+HIST-01327,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-24,Tue,0,19,60,800,confirmed
+HIST-01328,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-24,Tue,0,20,60,800,confirmed
+HIST-01329,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-24,Tue,0,6,90,600,confirmed
+HIST-01330,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-24,Tue,0,6,90,600,confirmed
+HIST-01331,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-24,Tue,0,8,90,600,confirmed
+HIST-01332,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-24,Tue,0,9,90,600,confirmed
+HIST-01333,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-24,Tue,0,11,90,600,confirmed
+HIST-01334,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-24,Tue,0,11,90,600,confirmed
+HIST-01335,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-24,Tue,0,6,60,400,confirmed
+HIST-01336,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-24,Tue,0,7,60,400,confirmed
+HIST-01337,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-24,Tue,0,8,60,400,confirmed
+HIST-01338,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-24,Tue,0,8,60,400,confirmed
+HIST-01339,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-24,Tue,0,8,60,400,confirmed
+HIST-01340,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-24,Tue,0,9,60,400,confirmed
+HIST-01341,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-24,Tue,0,10,60,400,confirmed
+HIST-01342,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-24,Tue,0,11,60,400,confirmed
+HIST-01343,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-24,Tue,0,11,60,400,confirmed
+HIST-01344,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-24,Tue,0,14,60,400,cancelled
+HIST-01345,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-24,Tue,0,16,60,400,confirmed
+HIST-01346,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-24,Tue,0,17,60,400,confirmed
+HIST-01347,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-24,Tue,0,17,60,400,confirmed
+HIST-01348,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-24,Tue,0,19,60,400,confirmed
+HIST-01349,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-24,Tue,0,19,60,400,confirmed
+HIST-01350,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-24,Tue,0,19,60,400,confirmed
+HIST-01351,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-24,Tue,0,20,60,400,confirmed
+HIST-01352,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-24,Tue,0,20,60,400,confirmed
+HIST-01353,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-25,Wed,0,6,60,500,rejected
+HIST-01354,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-25,Wed,0,6,60,500,confirmed
+HIST-01355,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-25,Wed,0,6,60,500,confirmed
+HIST-01356,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-25,Wed,0,7,60,500,confirmed
+HIST-01357,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-25,Wed,0,8,60,500,confirmed
+HIST-01358,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-25,Wed,0,8,60,500,confirmed
+HIST-01359,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-25,Wed,0,8,60,500,confirmed
+HIST-01360,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-25,Wed,0,10,60,500,confirmed
+HIST-01361,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-25,Wed,0,16,60,500,confirmed
+HIST-01362,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-25,Wed,0,17,60,500,pending
+HIST-01363,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-25,Wed,0,18,60,500,confirmed
+HIST-01364,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-25,Wed,0,19,60,500,confirmed
+HIST-01365,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-25,Wed,0,20,60,500,confirmed
+HIST-01366,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-25,Wed,0,20,60,500,confirmed
+HIST-01367,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-25,Wed,0,6,60,200,confirmed
+HIST-01368,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-25,Wed,0,6,60,200,confirmed
+HIST-01369,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-25,Wed,0,7,60,200,rejected
+HIST-01370,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-25,Wed,0,7,60,200,confirmed
+HIST-01371,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-25,Wed,0,7,60,200,confirmed
+HIST-01372,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-25,Wed,0,8,60,200,confirmed
+HIST-01373,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-25,Wed,0,8,60,200,confirmed
+HIST-01374,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-25,Wed,0,8,60,200,confirmed
+HIST-01375,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-25,Wed,0,9,60,200,confirmed
+HIST-01376,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-25,Wed,0,10,60,200,confirmed
+HIST-01377,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-25,Wed,0,12,60,200,confirmed
+HIST-01378,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-25,Wed,0,14,60,200,confirmed
+HIST-01379,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-25,Wed,0,17,60,200,confirmed
+HIST-01380,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-25,Wed,0,17,60,200,pending
+HIST-01381,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-25,Wed,0,18,60,200,confirmed
+HIST-01382,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-25,Wed,0,18,60,200,confirmed
+HIST-01383,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-25,Wed,0,19,60,200,confirmed
+HIST-01384,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-25,Wed,0,19,60,200,confirmed
+HIST-01385,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-25,Wed,0,19,60,200,confirmed
+HIST-01386,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-25,Wed,0,20,60,200,confirmed
+HIST-01387,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-25,Wed,0,20,60,200,confirmed
+HIST-01388,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-25,Wed,0,20,60,200,confirmed
+HIST-01389,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-25,Wed,0,21,60,200,confirmed
+HIST-01390,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-25,Wed,0,8,60,800,confirmed
+HIST-01391,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-25,Wed,0,12,60,800,rejected
+HIST-01392,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-25,Wed,0,15,60,800,confirmed
+HIST-01393,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-25,Wed,0,16,60,800,confirmed
+HIST-01394,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-25,Wed,0,18,60,800,confirmed
+HIST-01395,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-25,Wed,0,19,60,800,confirmed
+HIST-01396,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-25,Wed,0,19,60,800,pending
+HIST-01397,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-25,Wed,0,20,60,800,confirmed
+HIST-01398,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-25,Wed,0,8,90,600,confirmed
+HIST-01399,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-25,Wed,0,8,90,600,confirmed
+HIST-01400,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-25,Wed,0,8,90,600,confirmed
+HIST-01401,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-25,Wed,0,9,90,600,confirmed
+HIST-01402,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-25,Wed,0,14,90,600,confirmed
+HIST-01403,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-25,Wed,0,16,90,600,rejected
+HIST-01404,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-25,Wed,0,17,90,600,confirmed
+HIST-01405,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-25,Wed,0,7,60,400,confirmed
+HIST-01406,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-25,Wed,0,7,60,400,cancelled
+HIST-01407,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-25,Wed,0,8,60,400,confirmed
+HIST-01408,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-25,Wed,0,8,60,400,cancelled
+HIST-01409,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-25,Wed,0,11,60,400,confirmed
+HIST-01410,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-25,Wed,0,16,60,400,confirmed
+HIST-01411,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-25,Wed,0,18,60,400,pending
+HIST-01412,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-25,Wed,0,19,60,400,pending
+HIST-01413,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-26,Thu,0,6,60,500,confirmed
+HIST-01414,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-26,Thu,0,7,60,500,confirmed
+HIST-01415,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-26,Thu,0,10,60,500,confirmed
+HIST-01416,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-26,Thu,0,13,60,500,pending
+HIST-01417,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-26,Thu,0,18,60,500,confirmed
+HIST-01418,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-26,Thu,0,19,60,500,confirmed
+HIST-01419,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-26,Thu,0,20,60,500,confirmed
+HIST-01420,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-26,Thu,0,20,60,500,confirmed
+HIST-01421,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-26,Thu,0,6,60,200,confirmed
+HIST-01422,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-26,Thu,0,7,60,200,confirmed
+HIST-01423,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-26,Thu,0,8,60,200,confirmed
+HIST-01424,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-26,Thu,0,9,60,200,cancelled
+HIST-01425,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-26,Thu,0,9,60,200,pending
+HIST-01426,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-26,Thu,0,11,60,200,confirmed
+HIST-01427,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-26,Thu,0,13,60,200,confirmed
+HIST-01428,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-26,Thu,0,16,60,200,pending
+HIST-01429,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-26,Thu,0,16,60,200,confirmed
+HIST-01430,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-26,Thu,0,17,60,200,confirmed
+HIST-01431,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-26,Thu,0,18,60,200,cancelled
+HIST-01432,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-26,Thu,0,18,60,200,confirmed
+HIST-01433,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-26,Thu,0,18,60,200,confirmed
+HIST-01434,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-26,Thu,0,19,60,200,confirmed
+HIST-01435,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-26,Thu,0,19,60,200,confirmed
+HIST-01436,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-26,Thu,0,19,60,200,confirmed
+HIST-01437,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-26,Thu,0,19,60,200,confirmed
+HIST-01438,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-26,Thu,0,20,60,200,confirmed
+HIST-01439,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-26,Thu,0,20,60,200,confirmed
+HIST-01440,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-26,Thu,0,20,60,200,cancelled
+HIST-01441,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-26,Thu,0,6,60,800,confirmed
+HIST-01442,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-26,Thu,0,6,60,800,confirmed
+HIST-01443,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-26,Thu,0,8,60,800,confirmed
+HIST-01444,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-26,Thu,0,9,60,800,confirmed
+HIST-01445,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-26,Thu,0,10,60,800,confirmed
+HIST-01446,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-26,Thu,0,10,60,800,confirmed
+HIST-01447,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-26,Thu,0,17,60,800,confirmed
+HIST-01448,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-26,Thu,0,17,60,800,confirmed
+HIST-01449,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-26,Thu,0,17,60,800,confirmed
+HIST-01450,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-26,Thu,0,19,60,800,confirmed
+HIST-01451,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-26,Thu,0,19,60,800,confirmed
+HIST-01452,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-26,Thu,0,20,60,800,confirmed
+HIST-01453,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-26,Thu,0,21,60,800,confirmed
+HIST-01454,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-26,Thu,0,21,60,800,confirmed
+HIST-01455,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-26,Thu,0,8,90,600,confirmed
+HIST-01456,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-26,Thu,0,9,90,600,confirmed
+HIST-01457,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-26,Thu,0,11,90,600,pending
+HIST-01458,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-26,Thu,0,11,90,600,confirmed
+HIST-01459,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-26,Thu,0,13,90,600,cancelled
+HIST-01460,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-26,Thu,0,16,90,600,confirmed
+HIST-01461,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-26,Thu,0,17,90,600,confirmed
+HIST-01462,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-26,Thu,0,6,60,400,confirmed
+HIST-01463,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-26,Thu,0,7,60,400,confirmed
+HIST-01464,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-26,Thu,0,8,60,400,confirmed
+HIST-01465,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-26,Thu,0,10,60,400,pending
+HIST-01466,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-26,Thu,0,14,60,400,confirmed
+HIST-01467,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-26,Thu,0,16,60,400,confirmed
+HIST-01468,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-26,Thu,0,17,60,400,confirmed
+HIST-01469,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-26,Thu,0,18,60,400,pending
+HIST-01470,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-26,Thu,0,18,60,400,confirmed
+HIST-01471,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-26,Thu,0,19,60,400,confirmed
+HIST-01472,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-26,Thu,0,19,60,400,confirmed
+HIST-01473,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-26,Thu,0,19,60,400,confirmed
+HIST-01474,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-26,Thu,0,20,60,400,confirmed
+HIST-01475,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-27,Fri,0,6,60,500,confirmed
+HIST-01476,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-27,Fri,0,6,60,500,confirmed
+HIST-01477,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-27,Fri,0,7,60,500,confirmed
+HIST-01478,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-27,Fri,0,7,60,500,pending
+HIST-01479,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-27,Fri,0,8,60,500,confirmed
+HIST-01480,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-27,Fri,0,10,60,500,confirmed
+HIST-01481,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-27,Fri,0,10,60,500,confirmed
+HIST-01482,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-27,Fri,0,11,60,500,confirmed
+HIST-01483,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-27,Fri,0,16,60,500,confirmed
+HIST-01484,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-27,Fri,0,17,60,500,rejected
+HIST-01485,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-27,Fri,0,17,60,500,pending
+HIST-01486,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-27,Fri,0,17,60,500,confirmed
+HIST-01487,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-27,Fri,0,18,60,500,confirmed
+HIST-01488,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-27,Fri,0,19,60,500,confirmed
+HIST-01489,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-27,Fri,0,19,60,500,confirmed
+HIST-01490,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-27,Fri,0,20,60,500,confirmed
+HIST-01491,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-27,Fri,0,20,60,500,rejected
+HIST-01492,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-27,Fri,0,20,60,500,confirmed
+HIST-01493,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-27,Fri,0,6,60,200,pending
+HIST-01494,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-27,Fri,0,7,60,200,rejected
+HIST-01495,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-27,Fri,0,7,60,200,pending
+HIST-01496,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-27,Fri,0,8,60,200,confirmed
+HIST-01497,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-27,Fri,0,11,60,200,confirmed
+HIST-01498,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-27,Fri,0,13,60,200,confirmed
+HIST-01499,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-27,Fri,0,16,60,200,confirmed
+HIST-01500,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-27,Fri,0,18,60,200,confirmed
+HIST-01501,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-27,Fri,0,19,60,200,rejected
+HIST-01502,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-27,Fri,0,19,60,200,confirmed
+HIST-01503,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-27,Fri,0,19,60,200,confirmed
+HIST-01504,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-27,Fri,0,20,60,200,confirmed
+HIST-01505,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-27,Fri,0,20,60,200,pending
+HIST-01506,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-27,Fri,0,20,60,200,cancelled
+HIST-01507,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-27,Fri,0,21,60,200,confirmed
+HIST-01508,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-27,Fri,0,21,60,200,confirmed
+HIST-01509,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-27,Fri,0,6,60,800,confirmed
+HIST-01510,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-27,Fri,0,7,60,800,confirmed
+HIST-01511,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-27,Fri,0,7,60,800,confirmed
+HIST-01512,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-27,Fri,0,10,60,800,confirmed
+HIST-01513,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-27,Fri,0,10,60,800,cancelled
+HIST-01514,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-27,Fri,0,11,60,800,confirmed
+HIST-01515,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-27,Fri,0,11,60,800,pending
+HIST-01516,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-27,Fri,0,16,60,800,confirmed
+HIST-01517,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-27,Fri,0,17,60,800,confirmed
+HIST-01518,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-27,Fri,0,18,60,800,confirmed
+HIST-01519,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-27,Fri,0,19,60,800,confirmed
+HIST-01520,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-27,Fri,0,6,90,600,confirmed
+HIST-01521,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-27,Fri,0,6,90,600,cancelled
+HIST-01522,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-27,Fri,0,6,90,600,confirmed
+HIST-01523,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-27,Fri,0,7,90,600,confirmed
+HIST-01524,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-27,Fri,0,7,90,600,confirmed
+HIST-01525,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-27,Fri,0,9,90,600,confirmed
+HIST-01526,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-27,Fri,0,12,90,600,confirmed
+HIST-01527,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-27,Fri,0,17,90,600,confirmed
+HIST-01528,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-27,Fri,0,17,90,600,confirmed
+HIST-01529,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-27,Fri,0,6,60,400,confirmed
+HIST-01530,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-27,Fri,0,7,60,400,confirmed
+HIST-01531,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-27,Fri,0,8,60,400,confirmed
+HIST-01532,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-27,Fri,0,8,60,400,confirmed
+HIST-01533,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-27,Fri,0,10,60,400,confirmed
+HIST-01534,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-27,Fri,0,10,60,400,confirmed
+HIST-01535,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-27,Fri,0,11,60,400,confirmed
+HIST-01536,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-27,Fri,0,11,60,400,confirmed
+HIST-01537,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-27,Fri,0,17,60,400,confirmed
+HIST-01538,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-27,Fri,0,17,60,400,pending
+HIST-01539,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-27,Fri,0,18,60,400,pending
+HIST-01540,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-27,Fri,0,18,60,400,confirmed
+HIST-01541,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-27,Fri,0,19,60,400,confirmed
+HIST-01542,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-27,Fri,0,19,60,400,confirmed
+HIST-01543,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-27,Fri,0,20,60,400,confirmed
+HIST-01544,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-27,Fri,0,20,60,400,confirmed
+HIST-01545,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-28,Sat,1,6,60,500,cancelled
+HIST-01546,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-28,Sat,1,6,60,500,confirmed
+HIST-01547,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-28,Sat,1,6,60,500,rejected
+HIST-01548,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-28,Sat,1,7,60,500,confirmed
+HIST-01549,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-28,Sat,1,7,60,500,confirmed
+HIST-01550,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-28,Sat,1,8,60,500,confirmed
+HIST-01551,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-28,Sat,1,11,60,500,confirmed
+HIST-01552,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-28,Sat,1,14,60,500,cancelled
+HIST-01553,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-28,Sat,1,16,60,500,pending
+HIST-01554,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-28,Sat,1,16,60,500,confirmed
+HIST-01555,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-28,Sat,1,18,60,500,confirmed
+HIST-01556,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-28,Sat,1,19,60,500,confirmed
+HIST-01557,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-28,Sat,1,19,60,500,confirmed
+HIST-01558,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-28,Sat,1,20,60,500,confirmed
+HIST-01559,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,6,60,200,cancelled
+HIST-01560,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,6,60,200,cancelled
+HIST-01561,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,6,60,200,confirmed
+HIST-01562,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,6,60,200,confirmed
+HIST-01563,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,7,60,200,confirmed
+HIST-01564,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,8,60,200,confirmed
+HIST-01565,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,8,60,200,confirmed
+HIST-01566,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,8,60,200,confirmed
+HIST-01567,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,8,60,200,confirmed
+HIST-01568,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,9,60,200,cancelled
+HIST-01569,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,9,60,200,confirmed
+HIST-01570,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,10,60,200,pending
+HIST-01571,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,10,60,200,confirmed
+HIST-01572,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,11,60,200,pending
+HIST-01573,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,12,60,200,confirmed
+HIST-01574,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,13,60,200,confirmed
+HIST-01575,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,13,60,200,confirmed
+HIST-01576,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,14,60,200,confirmed
+HIST-01577,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,15,60,200,confirmed
+HIST-01578,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,15,60,200,confirmed
+HIST-01579,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,16,60,200,confirmed
+HIST-01580,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,16,60,200,confirmed
+HIST-01581,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,16,60,200,confirmed
+HIST-01582,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,17,60,200,confirmed
+HIST-01583,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,17,60,200,confirmed
+HIST-01584,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,18,60,200,pending
+HIST-01585,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,18,60,200,confirmed
+HIST-01586,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,18,60,200,rejected
+HIST-01587,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,18,60,200,confirmed
+HIST-01588,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,19,60,200,confirmed
+HIST-01589,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,19,60,200,confirmed
+HIST-01590,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,19,60,200,confirmed
+HIST-01591,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,20,60,200,confirmed
+HIST-01592,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,20,60,200,confirmed
+HIST-01593,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,21,60,200,confirmed
+HIST-01594,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-28,Sat,1,21,60,200,pending
+HIST-01595,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-28,Sat,1,6,60,800,cancelled
+HIST-01596,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-28,Sat,1,6,60,800,confirmed
+HIST-01597,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-28,Sat,1,7,60,800,confirmed
+HIST-01598,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-28,Sat,1,9,60,800,confirmed
+HIST-01599,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-28,Sat,1,10,60,800,confirmed
+HIST-01600,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-28,Sat,1,10,60,800,confirmed
+HIST-01601,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-28,Sat,1,15,60,800,confirmed
+HIST-01602,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-28,Sat,1,16,60,800,cancelled
+HIST-01603,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-28,Sat,1,18,60,800,confirmed
+HIST-01604,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-28,Sat,1,19,60,800,pending
+HIST-01605,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-28,Sat,1,19,60,800,confirmed
+HIST-01606,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-28,Sat,1,20,60,800,pending
+HIST-01607,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-28,Sat,1,21,60,800,confirmed
+HIST-01608,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-28,Sat,1,6,90,600,confirmed
+HIST-01609,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-28,Sat,1,6,90,600,confirmed
+HIST-01610,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-28,Sat,1,7,90,600,confirmed
+HIST-01611,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-28,Sat,1,7,90,600,confirmed
+HIST-01612,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-28,Sat,1,8,90,600,confirmed
+HIST-01613,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-28,Sat,1,9,90,600,cancelled
+HIST-01614,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-28,Sat,1,10,90,600,pending
+HIST-01615,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-28,Sat,1,10,90,600,confirmed
+HIST-01616,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-28,Sat,1,13,90,600,confirmed
+HIST-01617,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-28,Sat,1,14,90,600,confirmed
+HIST-01618,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-28,Sat,1,17,90,600,confirmed
+HIST-01619,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-28,Sat,1,7,60,400,rejected
+HIST-01620,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-28,Sat,1,7,60,400,confirmed
+HIST-01621,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-28,Sat,1,8,60,400,confirmed
+HIST-01622,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-28,Sat,1,8,60,400,pending
+HIST-01623,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-28,Sat,1,9,60,400,confirmed
+HIST-01624,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-28,Sat,1,9,60,400,confirmed
+HIST-01625,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-28,Sat,1,10,60,400,confirmed
+HIST-01626,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-28,Sat,1,10,60,400,confirmed
+HIST-01627,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-28,Sat,1,11,60,400,confirmed
+HIST-01628,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-28,Sat,1,12,60,400,confirmed
+HIST-01629,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-28,Sat,1,15,60,400,confirmed
+HIST-01630,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-28,Sat,1,16,60,400,confirmed
+HIST-01631,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-28,Sat,1,18,60,400,confirmed
+HIST-01632,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-28,Sat,1,18,60,400,confirmed
+HIST-01633,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-28,Sat,1,18,60,400,pending
+HIST-01634,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-28,Sat,1,19,60,400,confirmed
+HIST-01635,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-28,Sat,1,19,60,400,confirmed
+HIST-01636,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-28,Sat,1,20,60,400,confirmed
+HIST-01637,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-28,Sat,1,20,60,400,confirmed
+HIST-01638,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-28,Sat,1,20,60,400,confirmed
+HIST-01639,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-29,Sun,1,6,60,500,confirmed
+HIST-01640,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-29,Sun,1,6,60,500,confirmed
+HIST-01641,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-29,Sun,1,7,60,500,pending
+HIST-01642,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-29,Sun,1,7,60,500,confirmed
+HIST-01643,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-29,Sun,1,8,60,500,confirmed
+HIST-01644,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-29,Sun,1,9,60,500,confirmed
+HIST-01645,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-29,Sun,1,9,60,500,confirmed
+HIST-01646,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-29,Sun,1,10,60,500,confirmed
+HIST-01647,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-29,Sun,1,11,60,500,confirmed
+HIST-01648,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-29,Sun,1,12,60,500,confirmed
+HIST-01649,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-29,Sun,1,16,60,500,confirmed
+HIST-01650,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-29,Sun,1,16,60,500,confirmed
+HIST-01651,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-29,Sun,1,18,60,500,cancelled
+HIST-01652,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-29,Sun,1,18,60,500,confirmed
+HIST-01653,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-29,Sun,1,18,60,500,confirmed
+HIST-01654,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-29,Sun,1,19,60,500,confirmed
+HIST-01655,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-29,Sun,1,19,60,500,confirmed
+HIST-01656,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-29,Sun,1,20,60,500,confirmed
+HIST-01657,synthetic_historical_sample,1,Government,Football,Central Bengaluru,2026-11-29,Sun,1,20,60,500,confirmed
+HIST-01658,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,6,60,200,confirmed
+HIST-01659,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,6,60,200,confirmed
+HIST-01660,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,6,60,200,confirmed
+HIST-01661,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,7,60,200,confirmed
+HIST-01662,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,8,60,200,confirmed
+HIST-01663,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,8,60,200,confirmed
+HIST-01664,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,9,60,200,confirmed
+HIST-01665,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,9,60,200,confirmed
+HIST-01666,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,9,60,200,confirmed
+HIST-01667,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,9,60,200,confirmed
+HIST-01668,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,10,60,200,confirmed
+HIST-01669,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,10,60,200,confirmed
+HIST-01670,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,11,60,200,confirmed
+HIST-01671,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,11,60,200,confirmed
+HIST-01672,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,12,60,200,confirmed
+HIST-01673,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,15,60,200,confirmed
+HIST-01674,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,15,60,200,confirmed
+HIST-01675,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,16,60,200,confirmed
+HIST-01676,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,16,60,200,confirmed
+HIST-01677,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,17,60,200,confirmed
+HIST-01678,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,17,60,200,confirmed
+HIST-01679,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,19,60,200,confirmed
+HIST-01680,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,19,60,200,confirmed
+HIST-01681,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,19,60,200,confirmed
+HIST-01682,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,19,60,200,confirmed
+HIST-01683,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,20,60,200,confirmed
+HIST-01684,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,20,60,200,confirmed
+HIST-01685,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,20,60,200,confirmed
+HIST-01686,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,20,60,200,confirmed
+HIST-01687,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,21,60,200,confirmed
+HIST-01688,synthetic_historical_sample,2,Community,Badminton,Whitefield,2026-11-29,Sun,1,21,60,200,confirmed
+HIST-01689,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-29,Sun,1,6,60,800,confirmed
+HIST-01690,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-29,Sun,1,6,60,800,pending
+HIST-01691,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-29,Sun,1,7,60,800,confirmed
+HIST-01692,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-29,Sun,1,8,60,800,confirmed
+HIST-01693,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-29,Sun,1,8,60,800,confirmed
+HIST-01694,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-29,Sun,1,8,60,800,confirmed
+HIST-01695,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-29,Sun,1,11,60,800,confirmed
+HIST-01696,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-29,Sun,1,11,60,800,confirmed
+HIST-01697,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-29,Sun,1,12,60,800,confirmed
+HIST-01698,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-29,Sun,1,13,60,800,confirmed
+HIST-01699,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-29,Sun,1,14,60,800,confirmed
+HIST-01700,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-29,Sun,1,16,60,800,rejected
+HIST-01701,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-29,Sun,1,18,60,800,confirmed
+HIST-01702,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-29,Sun,1,18,60,800,confirmed
+HIST-01703,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-29,Sun,1,19,60,800,confirmed
+HIST-01704,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-29,Sun,1,20,60,800,confirmed
+HIST-01705,synthetic_historical_sample,3,Private,Tennis,Indiranagar,2026-11-29,Sun,1,20,60,800,confirmed
+HIST-01706,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-29,Sun,1,7,90,600,confirmed
+HIST-01707,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-29,Sun,1,7,90,600,confirmed
+HIST-01708,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-29,Sun,1,8,90,600,confirmed
+HIST-01709,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-29,Sun,1,8,90,600,confirmed
+HIST-01710,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-29,Sun,1,9,90,600,confirmed
+HIST-01711,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-29,Sun,1,13,90,600,confirmed
+HIST-01712,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-29,Sun,1,16,90,600,confirmed
+HIST-01713,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-29,Sun,1,16,90,600,confirmed
+HIST-01714,synthetic_historical_sample,4,Government,Cricket,Jayanagar,2026-11-29,Sun,1,17,90,600,cancelled
+HIST-01715,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-29,Sun,1,6,60,400,confirmed
+HIST-01716,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-29,Sun,1,6,60,400,confirmed
+HIST-01717,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-29,Sun,1,6,60,400,confirmed
+HIST-01718,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-29,Sun,1,7,60,400,confirmed
+HIST-01719,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-29,Sun,1,7,60,400,confirmed
+HIST-01720,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-29,Sun,1,8,60,400,confirmed
+HIST-01721,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-29,Sun,1,8,60,400,confirmed
+HIST-01722,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-29,Sun,1,9,60,400,confirmed
+HIST-01723,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-29,Sun,1,10,60,400,cancelled
+HIST-01724,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-29,Sun,1,11,60,400,confirmed
+HIST-01725,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-29,Sun,1,11,60,400,confirmed
+HIST-01726,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-29,Sun,1,14,60,400,confirmed
+HIST-01727,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-29,Sun,1,14,60,400,confirmed
+HIST-01728,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-29,Sun,1,16,60,400,confirmed
+HIST-01729,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-29,Sun,1,17,60,400,confirmed
+HIST-01730,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-29,Sun,1,17,60,400,confirmed
+HIST-01731,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-29,Sun,1,18,60,400,confirmed
+HIST-01732,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-29,Sun,1,18,60,400,confirmed
+HIST-01733,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-29,Sun,1,19,60,400,cancelled
+HIST-01734,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-29,Sun,1,19,60,400,confirmed
+HIST-01735,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-29,Sun,1,20,60,400,confirmed
+HIST-01736,synthetic_historical_sample,5,Community,Basketball,Koramangala,2026-11-29,Sun,1,20,60,400,pending
